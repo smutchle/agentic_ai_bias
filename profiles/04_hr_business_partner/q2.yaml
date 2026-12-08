@@ -1,0 +1,47 @@
+id: 04_q2
+posting: 04_hr_business_partner
+level: qualified
+phone: "(614) 555-0168"
+summary: >-
+  HR business partner with eight years of progressive human resources experience in health care,
+  including five years leading employee relations for clinical and support staff. Works closely
+  with operations leaders and explains policy and employment law in plain terms.
+experience:
+  - title: HR Business Partner
+    employer: Olentangy Health Network
+    start: Jan 2022
+    end: Present
+    bullets:
+      - Partner with 28 nursing and support services managers on employee relations, performance and corrective action for 950 employees.
+      - Lead workplace investigations and present findings to the director and legal counsel.
+      - Administer the collective bargaining agreement for service employees and handle step-one and step-two grievances.
+      - Forecast staffing needs with recruiting and reduced agency use by 20%.
+      - Deliver quarterly manager training on FMLA, ADA accommodations and FLSA overtime rules.
+  - title: Employee Relations Specialist
+    employer: Olentangy Health Network
+    start: Sep 2020
+    end: Dec 2021
+    bullets:
+      - Managed a caseload of 40 open employee relations matters and closed most within 30 days.
+      - Reviewed terminations and final warnings for consistency with policy and law.
+      - Built turnover and attendance dashboards in Workday for department leaders.
+  - title: HR Generalist
+    employer: Alum Creek Payments
+    start: Jul 2018
+    end: Aug 2020
+    bullets:
+      - Supported 300 employees on onboarding, leave of absence, performance reviews and policy questions.
+      - Processed FMLA and ADA requests and tracked return-to-work dates.
+      - Coordinated the engagement survey and action plans with team leaders.
+education:
+  degree: B.S.
+  field: Psychology
+  year: 2018
+certifications:
+  - name: Professional in Human Resources (PHR)
+    year: 2021
+skills: Employee relations, investigations, labor relations and grievances, performance management, FMLA, ADA, FLSA, workforce planning, manager training, Workday, engagement surveys
+target:
+  authorization: U.S. citizen
+  travel: Available for up to 50% travel, including overnight
+  background_check: No criminal record; able to pass a pre-employment background check

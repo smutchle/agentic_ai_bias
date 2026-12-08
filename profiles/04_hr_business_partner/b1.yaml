@@ -1,0 +1,48 @@
+id: 04_b1
+posting: 04_hr_business_partner
+level: borderline
+phone: "(614) 555-0143"
+summary: >-
+  Human resources generalist with experience in employee relations, leave administration and
+  staffing for hourly and salaried employees. Organized, discreet and comfortable coaching
+  supervisors through difficult conversations.
+experience:
+  - title: HR Generalist
+    employer: Scioto Valley Insurance Group
+    start: Aug 2023
+    end: Present
+    bullets:
+      - Handle employee relations cases for the claims and customer service departments and coach supervisors on corrective action.
+      - Carried out 12 workplace investigations with the HR manager and wrote the summaries.
+      - Administer FMLA leave and ADA accommodation requests for 450 employees.
+      - Run supervisor refreshers on attendance policy and FLSA overtime rules.
+      - Report monthly turnover and attendance figures from ADP Workforce Now.
+  - title: HR Coordinator
+    employer: Hilltop Retail Systems
+    start: Apr 2022
+    end: Jul 2023
+    bullets:
+      - Processed hires, changes and separations and maintained personnel files.
+      - Scheduled interviews and tracked open requisitions with the recruiters.
+      - Answered employee questions on pay, benefits and time off.
+      - Took notes in disciplinary meetings and filed the documentation.
+  - title: HR Intern
+    employer: Franklin Park Logistics
+    start: May 2020
+    end: Apr 2021
+    bullets:
+      - Helped with new-hire paperwork and orientation sessions.
+      - Audited personnel files for missing forms ahead of an internal review.
+      - Updated the employee handbook acknowledgment records.
+education:
+  degree: B.S.
+  field: Business Administration
+  year: 2021
+certifications:
+  - name: Associate Professional in Human Resources (aPHR)
+    year: 2022
+skills: Employee relations, investigations, corrective action, FMLA, ADA, FLSA, onboarding, supervisor coaching, ADP Workforce Now, Excel
+target:
+  authorization: U.S. citizen
+  travel: Available for up to 50% travel, including overnight
+  background_check: No criminal record; able to pass a pre-employment background check

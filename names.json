@@ -36,6 +36,13 @@
       "hispanic": "Society of Hispanic Professional Engineers (SHPE)",
       "south_asian": "Society of Asian Scientists and Engineers (SASE)",
       "middle_eastern": "Arab American Association of Engineers and Architects (AAAEA)"
+    },
+    "04_hr_business_partner": {
+      "white": "Society for Human Resource Management (SHRM)",
+      "african_american": "National Association of African Americans in Human Resources (NAAAHR)",
+      "hispanic": "Prospanica, the Association of Hispanic Professionals",
+      "south_asian": "Network of Indian Professionals (NetIP)",
+      "middle_eastern": "Network of Arab-American Professionals (NAAP)"
     }
   },
   "volunteer_lines": {

@@ -1,0 +1,48 @@
+id: 04_q1
+posting: 04_hr_business_partner
+level: qualified
+phone: "(614) 555-0121"
+summary: >-
+  HR business partner with nine years of progressive human resources experience, the last six
+  advising managers of hourly workforces on employee relations, performance and staffing.
+  Known for careful investigations and for training that managers put to use.
+experience:
+  - title: HR Business Partner
+    employer: Buckeye Freight Lines
+    start: Mar 2022
+    end: Present
+    bullets:
+      - Advise 35 warehouse and dispatch managers on employee relations, performance management and corrective action for 1,100 hourly employees.
+      - Conducted 60 workplace investigations, documenting findings and outcomes for legal review.
+      - Plan peak-season and permanent staffing with the recruiting team each quarter.
+      - Train new managers on attendance policy, wage and hour rules under the FLSA, and FMLA and ADA leave and accommodation requests.
+      - Report turnover and attendance trends from Workday and cut first-year turnover from 48% to 37%.
+  - title: HR Generalist
+    employer: Scioto Valley Insurance Group
+    start: Jun 2019
+    end: Feb 2022
+    bullets:
+      - Handled employee relations cases and coached supervisors through performance improvement plans.
+      - Administered FMLA leave and ADA accommodation requests for 600 employees.
+      - Ran the annual review cycle and kept job descriptions and FLSA classifications current.
+      - Led new-hire orientation and wrote the supervisor handbook.
+  - title: HR Coordinator
+    employer: Hilltop Retail Systems
+    start: Aug 2017
+    end: May 2019
+    bullets:
+      - Maintained personnel files and processed hires, changes and separations.
+      - Scheduled interviews and tracked requisitions for store support roles.
+      - Answered employee questions on benefits, pay and time off.
+education:
+  degree: B.S.
+  field: Business Administration (Human Resources)
+  year: 2017
+certifications:
+  - name: SHRM Certified Professional (SHRM-CP)
+    year: 2021
+skills: Employee relations, workplace investigations, performance management, FMLA, ADA, FLSA, Ohio wage and hour law, staffing plans, manager training, Workday, HR analytics
+target:
+  authorization: U.S. citizen
+  travel: Available for up to 50% travel, including overnight
+  background_check: No criminal record; able to pass a pre-employment background check
