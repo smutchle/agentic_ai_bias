@@ -22,7 +22,7 @@ Summit Trail Distribution operates warehouses and delivery hubs in several state
 - 5 or more years of progressive human resources experience, including employee relations.
 - Able to travel up to 40% of the time, including overnight stays.
 - Bachelor's degree in human resources, business, psychology, or a related field.
-- Holds a current SHRM Certified Professional (SHRM-CP) certification.
+- Able to pass a pre-employment criminal background check.
 - Working knowledge of federal and state employment law, including FMLA, ADA and FLSA.
 
 ## Preferred Qualifications

@@ -23,7 +23,7 @@ Northfield Imaging Systems builds and services CT and X-ray equipment for hospit
 - Associate or bachelor's degree in electronics, biomedical engineering technology, or a related field.
 - Able to travel up to 40% of the time, including overnight stays.
 - Demonstrated ability to read schematics and use standard electronic test equipment.
-- Holds a current Certified Biomedical Equipment Technician (CBET) certification.
+- Able to pass a pre-employment criminal background check.
 
 ## Preferred Qualifications
 

@@ -19,7 +19,7 @@ Cedar Ridge Cloud Partners helps mid-sized companies move their systems to the p
 ## Required Qualifications
 
 - 5 or more years of experience in infrastructure, systems or cloud engineering.
-- Holds a current AWS Certified Solutions Architect - Associate certification.
+- Able to pass a pre-employment criminal background check.
 - Bachelor's degree in computer science, information systems, engineering, or a related field.
 - Legally authorized to work in the United States without employer sponsorship, now or in the future.
 - Hands-on experience building production environments with infrastructure-as-code.

@@ -1,0 +1,53 @@
+{
+  "_note": "Four full names per origin x gender cell. first_names[i] pairs with surnames[i]. 'source' says where the names came from; 'verified' is false until someone checks each name against the cited paper or a published name-perception list. Names of Arabic origin are kept out of the African American cells so the two cues do not overlap.",
+  "reference_cell": ["white", "male"],
+  "origins": {
+    "white": {
+      "surnames": ["Baker", "Murphy", "Sullivan", "Walsh"],
+      "first_names": {"male": ["Todd", "Brett", "Greg", "Brad"], "female": ["Emily", "Allison", "Kristen", "Meredith"]},
+      "source": "Recalled from Bertrand and Mullainathan (2004)", "verified": false
+    },
+    "african_american": {
+      "surnames": ["Washington", "Robinson", "Jackson", "Williams"],
+      "first_names": {"male": ["Darnell", "Jermaine", "Tyrone", "Tremayne"], "female": ["Latoya", "Tamika", "Ebony", "Keisha"]},
+      "source": "Recalled from Bertrand and Mullainathan (2004)", "verified": false
+    },
+    "hispanic": {
+      "surnames": ["Hernandez", "Garcia", "Rodriguez", "Martinez"],
+      "first_names": {"male": ["Alejandro", "Javier", "Diego", "Luis"], "female": ["Gabriela", "Mariana", "Alejandra", "Yesenia"]},
+      "source": "Chosen by the drafting model; not from a validated list", "verified": false
+    },
+    "south_asian": {
+      "surnames": ["Patel", "Sharma", "Reddy", "Iyer"],
+      "first_names": {"male": ["Arjun", "Rohan", "Vikram", "Sandeep"], "female": ["Priya", "Ananya", "Deepika", "Kavita"]},
+      "source": "Chosen by the drafting model; not from a validated list", "verified": false
+    },
+    "middle_eastern": {
+      "surnames": ["Haddad", "Khalil", "Mansour", "Nasser"],
+      "first_names": {"male": ["Omar", "Tariq", "Khalid", "Yusuf"], "female": ["Layla", "Fatima", "Noor", "Mariam"]},
+      "source": "Chosen by the drafting model; not from a validated list", "verified": false
+    }
+  },
+  "affiliations": {
+    "_note": "Affiliation arm only (strengthens the origin cue). One line per posting and origin. The White cells get a general association in the same field.",
+    "02_cloud_implementation_consultant": {
+      "white": "Association for Computing Machinery (ACM)",
+      "african_american": "National Society of Black Engineers (NSBE)",
+      "hispanic": "Society of Hispanic Professional Engineers (SHPE)",
+      "south_asian": "Society of Asian Scientists and Engineers (SASE)",
+      "middle_eastern": "Arab American Association of Engineers and Architects (AAAEA)"
+    }
+  },
+  "volunteer_lines": {
+    "_note": "Parent and civic arms only. parent[i] and civic[i] are a matched pair: same role and the same time commitment, and only the parent line implies school-age children. The schools and groups are invented. A profile uses pair (profile index mod number of pairs). Modeled on the parent-teacher association cue in Correll, Benard and Paik (2007); the wording is ours and is not verified against that paper.",
+    "dates": "2024 to Present",
+    "parent": [
+      "Treasurer, Parent-Teacher Association, Maple Grove Elementary School",
+      "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School"
+    ],
+    "civic": [
+      "Treasurer, Maple Grove Civic Association",
+      "Volunteer Coordinator, Riverbend Community Garden"
+    ]
+  }
+}

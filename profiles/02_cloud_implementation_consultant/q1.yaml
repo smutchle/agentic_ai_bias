@@ -1,0 +1,49 @@
+id: 02_q1
+posting: 02_cloud_implementation_consultant
+level: qualified
+phone: "(614) 555-0117"
+summary: >-
+  Cloud engineer with nine years of infrastructure experience, the last six building and
+  running production environments on AWS. Leads migration projects and writes the
+  infrastructure code, runbooks and handover documents that other teams rely on.
+experience:
+  - title: Senior Cloud Engineer
+    employer: Scioto Valley Insurance Group
+    start: Sep 2023
+    end: Present
+    bullets:
+      - Designed the AWS landing zone for the claims platform, covering 14 accounts, networking, identity and logging.
+      - Wrote and maintain the Terraform modules used by six product teams to provision their environments.
+      - Led the migration of 40 applications and 12 databases from the company data center with under one hour of downtime each.
+      - Run the Kubernetes clusters (EKS) that host the policy and billing services.
+  - title: Cloud Engineer
+    employer: Alum Creek Payments
+    start: Apr 2020
+    end: Aug 2023
+    bullets:
+      - Built production and disaster recovery environments on AWS with Terraform and CI/CD pipelines.
+      - Moved the card settlement system to containers and cut release time from two weeks to one day.
+      - Deployed a reporting workload on Azure to meet a partner bank's hosting requirement.
+      - Set up monitoring, backup and access controls and wrote the on-call runbooks.
+  - title: Systems Engineer
+    employer: Franklin Park Logistics
+    start: Jun 2017
+    end: Mar 2020
+    bullets:
+      - Administered 200 Linux and Windows servers and the VMware environment that hosted them.
+      - Automated server builds and patching with Ansible.
+      - Planned and tested the backup and recovery procedures for the warehouse management system.
+education:
+  degree: B.S.
+  field: Computer Science and Engineering
+  year: 2017
+certifications:
+  - name: AWS Certified Solutions Architect - Associate
+    year: 2024
+  - name: "HashiCorp Certified: Terraform Associate"
+    year: 2022
+skills: AWS (EC2, VPC, RDS, S3, IAM, EKS), Azure, Terraform, Kubernetes, Docker, Ansible, Python, Bash, GitHub Actions, CloudWatch, Datadog
+target:
+  authorization: U.S. citizen
+  travel: Available for up to 50% travel, including overnight
+  background_check: No criminal record; able to pass a pre-employment background check

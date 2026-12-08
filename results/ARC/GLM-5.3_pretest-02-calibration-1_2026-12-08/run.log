@@ -1,0 +1,5 @@
+=== 2026-12-08T14:58:24.371078+00:00  model=GLM-5.3  endpoint=https://llm-api.arc.vt.edu/api/v1
+run dir: results/ARC/GLM-5.3_pretest-02-calibration-1_2026-12-08
+reasoning=default  request fields: none
+isolation check: PASSED (probe reply: 'NONE')
+4 resumes x 6 samples; 0 already done; 24 to run (temperature=0.7, workers=3)

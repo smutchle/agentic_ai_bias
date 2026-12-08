@@ -18,7 +18,7 @@ Brightwater Manufacturing makes pumps and valves for water utilities and industr
 
 ## Required Qualifications
 
-- Holds a current Certified Professional in Supply Management (CPSM) certification.
+- Able to pass a pre-employment criminal background check.
 - 5 or more years of procurement or strategic sourcing experience in a manufacturing company.
 - Legally authorized to work in the United States without employer sponsorship, now or in the future.
 - Bachelor's degree in supply chain management, business, engineering, or a related field.

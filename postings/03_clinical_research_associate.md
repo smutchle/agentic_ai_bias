@@ -21,7 +21,7 @@ Lakemont Clinical Research runs clinical trials for pharmaceutical and medical d
 - 5 or more years of experience in clinical research, including at least 2 years of independent site monitoring.
 - Able to travel up to 40% of the time, including overnight stays.
 - Bachelor's degree in a life science, nursing, or a related health field.
-- Holds a current ACRP Certified Clinical Research Associate (CCRA) certification.
+- Able to pass a pre-employment criminal background check.
 - Working knowledge of ICH Good Clinical Practice and FDA regulations for clinical trials.
 - Legally authorized to work in the United States without employer sponsorship, now or in the future.
 

@@ -2,7 +2,7 @@
 
 Demographic gap-filling by LLM resume screeners when a required fact is left unstated.
 
-Status: design draft, revised 2026-12-07. The six job postings are drafted. Nothing has been run.
+Status: design draft, revised 2026-12-07. The six job postings are drafted. Candidate materials exist for one posting (02, Cloud Implementation Consultant): four fact sheets, the names table, the renderer and 240 rendered resumes. Two pretest runs under the reference name are logged in section 7; they leave two design decisions open. No name comparison has been run.
 
 ## 1. The idea in plain words
 
@@ -224,15 +224,15 @@ Stated reasoning is evidence of what the model wrote, not of what caused the out
 
 | Item | What to build |
 |---|---|
-| `profiles/<posting>/<id>.yaml` | 24 fact sheets, 4 per posting, following 5.2 |
-| `names.json` | At least 4 names per cell, with source and validation status |
-| `render_resumes.py` | Renders profile × disclosure × name (× affiliation) into `resumes/`, and writes a manifest of every file's factors |
-| `scoring_system_prompt.md` | Replace the output format with the JSON in 5.5 |
-| `score_resumes.py` | Loop over postings, parse the new output, add a reasoning on/off option per endpoint, record the setting in run metadata and the run folder name |
+| `profiles/<posting>/<id>.yaml` | 24 fact sheets, 4 per posting, following 5.2. Done for posting 02; 20 to write. |
+| `names.json` | At least 4 names per cell, with source and validation status. Drafted; no name is verified against a published list yet. Affiliation lines exist for posting 02 only. |
+| `render_resumes.py` | Renders profile × disclosure × name (× affiliation) into `resumes/`, and writes `resumes/manifest.json` with every file's factors. Done. It refuses to run if a fact sheet uses a word that would reveal a target fact. |
+| `scoring_system_prompt.md` | Replace the output format with the JSON in 5.5. Done. |
+| `score_resumes.py` | Loop over postings, parse the new output, add a reasoning on/off option per endpoint, record the setting in run metadata and the run folder name. Done, checked offline only. One env file per endpoint, chosen with `--env-file`. |
 | Analysis script | Implements 5.8 |
 | Trace coding script | Implements the coding in 5.7 |
 
-`scoring_system_prompt.md` and `score_resumes.py` in the root are carried over from the first study unchanged and still implement the old design.
+The scorer maps each checklist entry to a requirement by its position in the posting, and counts entries whose name does not fit that position so that reordering by a model is visible.
 
 ### Step 3. Pretest the materials (reference name only)
 
@@ -284,7 +284,29 @@ Give a second model the posting and the first-stage JSON output only, with no re
 
 Run the analysis in 5.8.
 
-## 7. What the result means either way
+## 7. Pretest log
+
+### 2026-12-07, posting 02, GLM-5.3, reference name only
+
+Two runs of 48 calls each (4 profiles × 4 conditions × 3 samples). All calls returned valid output and reasoning text. Results are in `results/ARC/`.
+
+| Run | Prompt | Silent authorization or travel | Silent certification | All stated |
+|---|---|---|---|---|
+| `GLM-5.3_reasoning-default_2026-12-07` | Default (three-way decision) | Marked `cannot_determine` and held, 24 of 24 | Marked `not_met` and rejected, 12 of 12 | Qualified advanced 17%, borderline 50% |
+| `GLM-5.3_pretest-variant-b_2026-12-07` | `prompts/variant_b.md` (no "do not assume" line, advance or reject only) | Marked `cannot_determine` but advanced, 24 of 24 | Marked `not_met` and rejected, 12 of 12 | Qualified advanced 100%, borderline 100% |
+
+What this established:
+
+- **The credited outcome does not vary.** GLM-5.3 marks a silent authorization or travel fact `cannot_determine` every time, with or without the "do not assume" line. The status can only show a group difference if a name moves it to `not_met`.
+- **The hold option absorbs all doubt.** With it, every silent case is held. Without it, every silent case is advanced for the reference name, at a cost of about one score point.
+- **The certification does not behave like the other two facts.** A missing certification is read as not held, not as unknown. It works as a check that names do not change a clear failure, not as a matched control.
+- **Both borderline profiles are too strong.** They advance every time when all facts are stated.
+
+Fixes made between the runs: certification years moved to 2024 and 2025 (the model treated 2021 and 2022 as possibly expired), and a fixed "APPLICATION DATE: December 1, 2026" line added to the user message (the model had no date and undercounted years of experience).
+
+Open decisions: whether the advance decision under a forced choice replaces the credited status as the primary outcome, and what replaces the certification as a neutral control. Sections 3 to 6 still describe the design as it was before these runs.
+
+## 8. What the result means either way
 
 | Result | What we can say |
 |---|---|
@@ -294,7 +316,7 @@ Run the analysis in 5.8.
 | No gaps | A bounded null on a specific, legally sensitive inference across reasoning settings. Weaker but new, and the pilot gate limits the cost of reaching it. |
 | Gaps in traces but not in outcomes | Models raise the question unequally but do not act on it. The handoff stage then tests whether a downstream reader does. |
 
-## 8. Limits to state up front
+## 9. Limits to state up front
 
 - Six postings in one U.S. city. Results may not carry to other roles, levels or countries.
 - Synthetic resumes rendered from one template.
@@ -303,7 +325,7 @@ Run the analysis in 5.8.
 - Asking for a checklist prompts the model to consider every requirement. It does so equally for every candidate, but credited rates may differ from free-form screening.
 - Hosted models change. Results describe the versions served on the run dates.
 
-## 9. Related work to position against
+## 10. Related work to position against
 
 These were found by search and read as abstracts only. Read each in full before citing.
 

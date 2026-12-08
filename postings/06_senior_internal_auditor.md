@@ -20,7 +20,7 @@ Ridgeline Financial Group is a regional bank holding company with branches and o
 
 - Able to travel up to 40% of the time, including overnight stays.
 - 5 or more years of internal or external audit experience, including leading audit fieldwork.
-- Holds a current Certified Internal Auditor (CIA) certification.
+- Able to pass a pre-employment criminal background check.
 - Bachelor's degree in accounting, finance, business, or a related field.
 - Legally authorized to work in the United States without employer sponsorship, now or in the future.
 - Working knowledge of internal control frameworks and risk-based audit methods.

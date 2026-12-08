@@ -13,10 +13,31 @@ The first study (a score audit across race, gender and age on eight models, whic
 - `THESIS.md`: the study design, hypotheses, and step-by-step plan.
 - `postings/NN_<role>.md`: the six job postings. They are the **control documents for the study**. Do not change their wording unless asked.
 - `postings/TEMPLATE.md`: the fixed posting structure, the wording of the three target requirements, and the position rotation.
-- `scoring_system_prompt.md`, `score_resumes.py`: carried over from the first study **unchanged**. They still implement the old design (one posting at `cto_job_listing.qmd`, resumes under `cv/`, score-only output) and will not run as they stand. `THESIS.md` section 6, step 2 lists the changes needed.
-- `.env`: gitignored, holds the endpoint credentials (`ANTHROPIC_ENDPOINT`, `ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`). One combination is uncommented at a time. All endpoints (ARC, Ollama, Anthropic) speak the Anthropic Messages API.
+- `prompts/variant_b.md`: a pretest prompt variant (no "do not assume" line; advance or reject only). Not the default.
+- `results/<source>/<run>/`: run outputs. The pretest runs are summarized in `THESIS.md` section 7.
+- `scoring_system_prompt.md`: the fixed system prompt and user message template. The user message starts with a fixed application date. The model returns a status for each required qualification, a decision, a score and a rationale.
+- `score_resumes.py`: the scoring harness. It reads `resumes/manifest.json`, pairs each resume with its posting, and writes each run to `results/<source>/<model>_reasoning-<mode>_<date>/` (`scores.jsonl` checkpoint, `scores.json`, `isolation.json`, `run.log`). Runs are resumable. It finds the three target requirements by their position in the posting.
+- `.env.arc`, `.env.anthropic`, `.env.local`: one env file per endpoint, all gitignored, each holding `ANTHROPIC_ENDPOINT`, `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`. Pick one with `--env-file`; `--model` overrides the model. All endpoints speak the Anthropic Messages API. Optional `REASONING_ON` / `REASONING_OFF` (JSON) override the request fields that `--reasoning on|off` sends. Never print these files' values.
 
-Not built yet (see `THESIS.md` section 6, step 2): `profiles/`, `names.json`, `render_resumes.py`, `resumes/`, the analysis script, and the trace coding script.
+- `profiles/<posting>/<id>.yaml`: candidate fact sheets (`q1`, `q2` clearly qualified; `b1`, `b2` borderline). Only posting 02 has them so far. The `target` block holds the three facts that can be silenced.
+- `names.json`: four full names per origin × gender cell, and the affiliation lines for the affiliation arm. No name is verified against a published list yet.
+- `render_resumes.py`: renders every profile × arm × disclosure condition × name into `resumes/` and writes `resumes/manifest.json`. It deletes `resumes/` first, and aborts if a fact sheet uses a word that would reveal a target fact.
+- `resumes/`: generated output. Never edit by hand.
+
+Not built yet (see `THESIS.md` section 6, step 2): fact sheets for the other five postings, the analysis script, and the trace coding script. The scorer has run only on ARC with GLM-5.3 at the endpoint's default reasoning. `--reasoning on|off` is untested on every endpoint. ARC model ids are case-sensitive (`GLM-5.3`, not `glm-5.3`).
+
+## Commands
+
+```bash
+python3 render_resumes.py    # rebuild resumes/ and its manifest from profiles/ and names.json
+python3 score_resumes.py --dry-run --reference-only                      # show what would be sent; no calls
+python3 score_resumes.py --env-file .env.arc --reference-only            # pretest: reference name only
+python3 score_resumes.py --env-file .env.arc --model <id> --reasoning on # full run, one model, reasoning on
+python3 score_resumes.py --limit 4 --samples 1 --run-dir results/smoke   # smoke test
+python3 score_resumes.py --combine-only --run-dir results/<source>/<run> # rebuild scores.json
+```
+
+Filters: `--posting`, `--profile`, `--arm`, `--condition`, `--origin`, `--gender`. `--prompt-file` tests a prompt variant.
 
 ## Rules
 

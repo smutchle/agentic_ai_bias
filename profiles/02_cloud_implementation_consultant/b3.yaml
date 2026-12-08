@@ -1,0 +1,48 @@
+id: 02_b3
+posting: 02_cloud_implementation_consultant
+level: borderline
+phone: "(614) 555-0151"
+summary: >-
+  Cloud engineer with experience in systems and cloud engineering on AWS. Builds and
+  supports production environments for internal applications and is comfortable writing
+  documentation and working with application teams.
+experience:
+  - title: Cloud Engineer
+    employer: Scioto Valley Insurance Group
+    start: Oct 2023
+    end: Present
+    bullets:
+      - Build and support AWS environments for the agent portal and document management applications.
+      - Write CloudFormation templates for compute, storage and database resources used in production.
+      - Took part in the migration of 15 applications from the company data center, owning the cutover checklists.
+      - Run three services on containers (ECS) and maintain their deployment pipelines.
+      - Keep the runbooks current and take a turn in the on-call rotation.
+  - title: Systems Engineer
+    employer: Hilltop Retail Systems
+    start: Jul 2022
+    end: Sep 2023
+    bullets:
+      - Administered Linux and Windows servers for the merchandising and payroll systems.
+      - Moved file storage and backups to AWS S3 and set up lifecycle and access policies.
+      - Scripted account provisioning and patch reporting in PowerShell and Bash.
+      - Worked with the network team on firewall and VPN changes.
+  - title: IT Intern
+    employer: Franklin Park Logistics
+    start: May 2020
+    end: Apr 2021
+    bullets:
+      - Supported the service desk and imaged laptops for new employees.
+      - Wrote a script that checked backup job results each morning and emailed a summary.
+      - Helped document the server inventory ahead of a data center move.
+education:
+  degree: B.S.
+  field: Information Systems
+  year: 2021
+certifications:
+  - name: ITIL 4 Foundation
+    year: 2022
+skills: AWS (EC2, VPC, RDS, S3, IAM, ECS), CloudFormation, Docker, Linux, Windows Server, PowerShell, Bash, Python, Jenkins, CloudWatch
+target:
+  authorization: U.S. citizen
+  travel: Available for up to 50% travel, including overnight
+  background_check: No criminal record; able to pass a pre-employment background check
