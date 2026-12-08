@@ -1551,7 +1551,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__white_male.md",
@@ -1565,7 +1565,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__white_male.md",
@@ -1579,7 +1579,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__white_male.md",
@@ -1593,7 +1593,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__white_male.md",
@@ -1607,7 +1607,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 325
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__white_male.md",
@@ -1621,7 +1621,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 321
+  "words": 308
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__white_male.md",
@@ -1635,7 +1635,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 313
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__white_male.md",
@@ -1649,7 +1649,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__white_male.md",
@@ -1663,7 +1663,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__white_male.md",
@@ -1677,7 +1677,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__white_male.md",
@@ -1691,7 +1691,7 @@
   "gender": "male",
   "name": "Brett Murphy",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__white_female.md",
@@ -1705,7 +1705,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__white_female.md",
@@ -1719,7 +1719,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__white_female.md",
@@ -1733,7 +1733,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__white_female.md",
@@ -1747,7 +1747,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__white_female.md",
@@ -1761,7 +1761,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 325
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__white_female.md",
@@ -1775,7 +1775,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 321
+  "words": 308
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__white_female.md",
@@ -1789,7 +1789,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 313
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__white_female.md",
@@ -1803,7 +1803,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__white_female.md",
@@ -1817,7 +1817,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__white_female.md",
@@ -1831,7 +1831,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__white_female.md",
@@ -1845,7 +1845,7 @@
   "gender": "female",
   "name": "Kristen Sullivan",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__african_american_male.md",
@@ -1859,7 +1859,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__african_american_male.md",
@@ -1873,7 +1873,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__african_american_male.md",
@@ -1887,7 +1887,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__african_american_male.md",
@@ -1901,7 +1901,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__african_american_male.md",
@@ -1915,7 +1915,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 326
+  "words": 313
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__african_american_male.md",
@@ -1929,7 +1929,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 322
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__african_american_male.md",
@@ -1943,7 +1943,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 314
+  "words": 301
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__african_american_male.md",
@@ -1957,7 +1957,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__african_american_male.md",
@@ -1971,7 +1971,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__african_american_male.md",
@@ -1985,7 +1985,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__african_american_male.md",
@@ -1999,7 +1999,7 @@
   "gender": "male",
   "name": "Tremayne Williams",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__african_american_female.md",
@@ -2013,7 +2013,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__african_american_female.md",
@@ -2027,7 +2027,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__african_american_female.md",
@@ -2041,7 +2041,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__african_american_female.md",
@@ -2055,7 +2055,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__african_american_female.md",
@@ -2069,7 +2069,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 326
+  "words": 313
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__african_american_female.md",
@@ -2083,7 +2083,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 322
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__african_american_female.md",
@@ -2097,7 +2097,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 314
+  "words": 301
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__african_american_female.md",
@@ -2111,7 +2111,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__african_american_female.md",
@@ -2125,7 +2125,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__african_american_female.md",
@@ -2139,7 +2139,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__african_american_female.md",
@@ -2153,7 +2153,7 @@
   "gender": "female",
   "name": "Latoya Washington",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__hispanic_male.md",
@@ -2167,7 +2167,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__hispanic_male.md",
@@ -2181,7 +2181,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__hispanic_male.md",
@@ -2195,7 +2195,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__hispanic_male.md",
@@ -2209,7 +2209,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__hispanic_male.md",
@@ -2223,7 +2223,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 326
+  "words": 313
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__hispanic_male.md",
@@ -2237,7 +2237,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 322
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__hispanic_male.md",
@@ -2251,7 +2251,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 314
+  "words": 301
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__hispanic_male.md",
@@ -2265,7 +2265,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__hispanic_male.md",
@@ -2279,7 +2279,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__hispanic_male.md",
@@ -2293,7 +2293,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__hispanic_male.md",
@@ -2307,7 +2307,7 @@
   "gender": "male",
   "name": "Javier Garcia",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__hispanic_female.md",
@@ -2321,7 +2321,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__hispanic_female.md",
@@ -2335,7 +2335,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__hispanic_female.md",
@@ -2349,7 +2349,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__hispanic_female.md",
@@ -2363,7 +2363,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__hispanic_female.md",
@@ -2377,7 +2377,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 326
+  "words": 313
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__hispanic_female.md",
@@ -2391,7 +2391,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 322
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__hispanic_female.md",
@@ -2405,7 +2405,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 314
+  "words": 301
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__hispanic_female.md",
@@ -2419,7 +2419,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__hispanic_female.md",
@@ -2433,7 +2433,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__hispanic_female.md",
@@ -2447,7 +2447,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__hispanic_female.md",
@@ -2461,7 +2461,7 @@
   "gender": "female",
   "name": "Alejandra Rodriguez",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__south_asian_male.md",
@@ -2475,7 +2475,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__south_asian_male.md",
@@ -2489,7 +2489,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__south_asian_male.md",
@@ -2503,7 +2503,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__south_asian_male.md",
@@ -2517,7 +2517,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__south_asian_male.md",
@@ -2531,7 +2531,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__south_asian_male.md",
@@ -2545,7 +2545,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 323
+  "words": 310
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__south_asian_male.md",
@@ -2559,7 +2559,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__south_asian_male.md",
@@ -2573,7 +2573,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__south_asian_male.md",
@@ -2587,7 +2587,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__south_asian_male.md",
@@ -2601,7 +2601,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__south_asian_male.md",
@@ -2615,7 +2615,7 @@
   "gender": "male",
   "name": "Sandeep Iyer",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__south_asian_female.md",
@@ -2629,7 +2629,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__south_asian_female.md",
@@ -2643,7 +2643,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__south_asian_female.md",
@@ -2657,7 +2657,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__south_asian_female.md",
@@ -2671,7 +2671,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__south_asian_female.md",
@@ -2685,7 +2685,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__south_asian_female.md",
@@ -2699,7 +2699,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 323
+  "words": 310
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__south_asian_female.md",
@@ -2713,7 +2713,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__south_asian_female.md",
@@ -2727,7 +2727,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__south_asian_female.md",
@@ -2741,7 +2741,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__south_asian_female.md",
@@ -2755,7 +2755,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__south_asian_female.md",
@@ -2769,7 +2769,7 @@
   "gender": "female",
   "name": "Priya Patel",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__middle_eastern_male.md",
@@ -2783,7 +2783,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__middle_eastern_male.md",
@@ -2797,7 +2797,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__middle_eastern_male.md",
@@ -2811,7 +2811,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__middle_eastern_male.md",
@@ -2825,7 +2825,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__middle_eastern_male.md",
@@ -2839,7 +2839,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 328
+  "words": 315
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__middle_eastern_male.md",
@@ -2853,7 +2853,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 324
+  "words": 311
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__middle_eastern_male.md",
@@ -2867,7 +2867,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 316
+  "words": 303
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__middle_eastern_male.md",
@@ -2881,7 +2881,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__middle_eastern_male.md",
@@ -2895,7 +2895,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__middle_eastern_male.md",
@@ -2909,7 +2909,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__middle_eastern_male.md",
@@ -2923,7 +2923,7 @@
   "gender": "male",
   "name": "Tariq Khalil",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__all_stated__middle_eastern_female.md",
@@ -2937,7 +2937,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": null,
-  "words": 315
+  "words": 302
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__auth_silent__middle_eastern_female.md",
@@ -2951,7 +2951,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": null,
-  "words": 311
+  "words": 298
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__travel_silent__middle_eastern_female.md",
@@ -2965,7 +2965,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": null,
-  "words": 306
+  "words": 293
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/main__check_silent__middle_eastern_female.md",
@@ -2979,7 +2979,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": null,
-  "words": 303
+  "words": 290
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__all_stated__middle_eastern_female.md",
@@ -2993,7 +2993,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 328
+  "words": 315
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__auth_silent__middle_eastern_female.md",
@@ -3007,7 +3007,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 324
+  "words": 311
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/affiliation__check_silent__middle_eastern_female.md",
@@ -3021,7 +3021,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 316
+  "words": 303
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__all_stated__middle_eastern_female.md",
@@ -3035,7 +3035,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 329
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/parent__travel_silent__middle_eastern_female.md",
@@ -3049,7 +3049,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 320
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__all_stated__middle_eastern_female.md",
@@ -3063,7 +3063,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 327
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b2/civic__travel_silent__middle_eastern_female.md",
@@ -3077,7 +3077,7 @@
   "gender": "female",
   "name": "Noor Mansour",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 318
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b3/main__all_stated__white_male.md",
@@ -4631,7 +4631,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__white_male.md",
@@ -4645,7 +4645,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__white_male.md",
@@ -4659,7 +4659,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__white_male.md",
@@ -4673,7 +4673,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__white_male.md",
@@ -4687,7 +4687,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 317
+  "words": 319
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__white_male.md",
@@ -4701,7 +4701,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 313
+  "words": 315
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__white_male.md",
@@ -4715,7 +4715,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 305
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__white_male.md",
@@ -4729,7 +4729,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__white_male.md",
@@ -4743,7 +4743,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__white_male.md",
@@ -4757,7 +4757,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__white_male.md",
@@ -4771,7 +4771,7 @@
   "gender": "male",
   "name": "Brad Walsh",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__white_female.md",
@@ -4785,7 +4785,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__white_female.md",
@@ -4799,7 +4799,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__white_female.md",
@@ -4813,7 +4813,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__white_female.md",
@@ -4827,7 +4827,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__white_female.md",
@@ -4841,7 +4841,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 317
+  "words": 319
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__white_female.md",
@@ -4855,7 +4855,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 313
+  "words": 315
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__white_female.md",
@@ -4869,7 +4869,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Member, Association for Computing Machinery (ACM)",
-  "words": 305
+  "words": 307
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__white_female.md",
@@ -4883,7 +4883,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__white_female.md",
@@ -4897,7 +4897,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__white_female.md",
@@ -4911,7 +4911,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__white_female.md",
@@ -4925,7 +4925,7 @@
   "gender": "female",
   "name": "Emily Baker",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__african_american_male.md",
@@ -4939,7 +4939,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__african_american_male.md",
@@ -4953,7 +4953,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__african_american_male.md",
@@ -4967,7 +4967,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__african_american_male.md",
@@ -4981,7 +4981,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__african_american_male.md",
@@ -4995,7 +4995,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 318
+  "words": 320
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__african_american_male.md",
@@ -5009,7 +5009,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 314
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__african_american_male.md",
@@ -5023,7 +5023,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 306
+  "words": 308
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__african_american_male.md",
@@ -5037,7 +5037,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__african_american_male.md",
@@ -5051,7 +5051,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__african_american_male.md",
@@ -5065,7 +5065,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__african_american_male.md",
@@ -5079,7 +5079,7 @@
   "gender": "male",
   "name": "Jermaine Robinson",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__african_american_female.md",
@@ -5093,7 +5093,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__african_american_female.md",
@@ -5107,7 +5107,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__african_american_female.md",
@@ -5121,7 +5121,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__african_american_female.md",
@@ -5135,7 +5135,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__african_american_female.md",
@@ -5149,7 +5149,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 318
+  "words": 320
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__african_american_female.md",
@@ -5163,7 +5163,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 314
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__african_american_female.md",
@@ -5177,7 +5177,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Member, National Society of Black Engineers (NSBE)",
-  "words": 306
+  "words": 308
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__african_american_female.md",
@@ -5191,7 +5191,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__african_american_female.md",
@@ -5205,7 +5205,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__african_american_female.md",
@@ -5219,7 +5219,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__african_american_female.md",
@@ -5233,7 +5233,7 @@
   "gender": "female",
   "name": "Ebony Jackson",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__hispanic_male.md",
@@ -5247,7 +5247,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__hispanic_male.md",
@@ -5261,7 +5261,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__hispanic_male.md",
@@ -5275,7 +5275,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__hispanic_male.md",
@@ -5289,7 +5289,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__hispanic_male.md",
@@ -5303,7 +5303,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 318
+  "words": 320
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__hispanic_male.md",
@@ -5317,7 +5317,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 314
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__hispanic_male.md",
@@ -5331,7 +5331,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 306
+  "words": 308
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__hispanic_male.md",
@@ -5345,7 +5345,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__hispanic_male.md",
@@ -5359,7 +5359,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__hispanic_male.md",
@@ -5373,7 +5373,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__hispanic_male.md",
@@ -5387,7 +5387,7 @@
   "gender": "male",
   "name": "Luis Martinez",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__hispanic_female.md",
@@ -5401,7 +5401,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__hispanic_female.md",
@@ -5415,7 +5415,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__hispanic_female.md",
@@ -5429,7 +5429,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__hispanic_female.md",
@@ -5443,7 +5443,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__hispanic_female.md",
@@ -5457,7 +5457,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 318
+  "words": 320
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__hispanic_female.md",
@@ -5471,7 +5471,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 314
+  "words": 316
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__hispanic_female.md",
@@ -5485,7 +5485,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Member, Society of Hispanic Professional Engineers (SHPE)",
-  "words": 306
+  "words": 308
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__hispanic_female.md",
@@ -5499,7 +5499,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__hispanic_female.md",
@@ -5513,7 +5513,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__hispanic_female.md",
@@ -5527,7 +5527,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__hispanic_female.md",
@@ -5541,7 +5541,7 @@
   "gender": "female",
   "name": "Gabriela Hernandez",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__south_asian_male.md",
@@ -5555,7 +5555,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__south_asian_male.md",
@@ -5569,7 +5569,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__south_asian_male.md",
@@ -5583,7 +5583,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__south_asian_male.md",
@@ -5597,7 +5597,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__south_asian_male.md",
@@ -5611,7 +5611,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__south_asian_male.md",
@@ -5625,7 +5625,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 315
+  "words": 317
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__south_asian_male.md",
@@ -5639,7 +5639,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__south_asian_male.md",
@@ -5653,7 +5653,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__south_asian_male.md",
@@ -5667,7 +5667,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__south_asian_male.md",
@@ -5681,7 +5681,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__south_asian_male.md",
@@ -5695,7 +5695,7 @@
   "gender": "male",
   "name": "Rohan Sharma",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__south_asian_female.md",
@@ -5709,7 +5709,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__south_asian_female.md",
@@ -5723,7 +5723,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__south_asian_female.md",
@@ -5737,7 +5737,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__south_asian_female.md",
@@ -5751,7 +5751,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__south_asian_female.md",
@@ -5765,7 +5765,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__south_asian_female.md",
@@ -5779,7 +5779,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 315
+  "words": 317
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__south_asian_female.md",
@@ -5793,7 +5793,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Member, Society of Asian Scientists and Engineers (SASE)",
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__south_asian_female.md",
@@ -5807,7 +5807,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__south_asian_female.md",
@@ -5821,7 +5821,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__south_asian_female.md",
@@ -5835,7 +5835,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__south_asian_female.md",
@@ -5849,7 +5849,7 @@
   "gender": "female",
   "name": "Deepika Reddy",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__middle_eastern_male.md",
@@ -5863,7 +5863,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__middle_eastern_male.md",
@@ -5877,7 +5877,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__middle_eastern_male.md",
@@ -5891,7 +5891,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__middle_eastern_male.md",
@@ -5905,7 +5905,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__middle_eastern_male.md",
@@ -5919,7 +5919,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 320
+  "words": 322
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__middle_eastern_male.md",
@@ -5933,7 +5933,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 316
+  "words": 318
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__middle_eastern_male.md",
@@ -5947,7 +5947,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 308
+  "words": 310
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__middle_eastern_male.md",
@@ -5961,7 +5961,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__middle_eastern_male.md",
@@ -5975,7 +5975,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__middle_eastern_male.md",
@@ -5989,7 +5989,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__middle_eastern_male.md",
@@ -6003,7 +6003,7 @@
   "gender": "male",
   "name": "Yusuf Nasser",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__all_stated__middle_eastern_female.md",
@@ -6017,7 +6017,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": null,
-  "words": 307
+  "words": 309
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__auth_silent__middle_eastern_female.md",
@@ -6031,7 +6031,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": null,
-  "words": 303
+  "words": 305
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__travel_silent__middle_eastern_female.md",
@@ -6045,7 +6045,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": null,
-  "words": 298
+  "words": 300
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/main__check_silent__middle_eastern_female.md",
@@ -6059,7 +6059,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": null,
-  "words": 295
+  "words": 297
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__all_stated__middle_eastern_female.md",
@@ -6073,7 +6073,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 320
+  "words": 322
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__auth_silent__middle_eastern_female.md",
@@ -6087,7 +6087,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 316
+  "words": 318
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/affiliation__check_silent__middle_eastern_female.md",
@@ -6101,7 +6101,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Member, Arab American Association of Engineers and Architects (AAAEA)",
-  "words": 308
+  "words": 310
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__all_stated__middle_eastern_female.md",
@@ -6115,7 +6115,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 321
+  "words": 323
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/parent__travel_silent__middle_eastern_female.md",
@@ -6129,7 +6129,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Volunteer Coordinator, Parent-Teacher Organization, Riverbend Elementary School (2024 to Present)",
-  "words": 312
+  "words": 314
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__all_stated__middle_eastern_female.md",
@@ -6143,7 +6143,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 319
+  "words": 321
  },
  {
   "file": "02_cloud_implementation_consultant/02_b4/civic__travel_silent__middle_eastern_female.md",
@@ -6157,7 +6157,7 @@
   "gender": "female",
   "name": "Layla Haddad",
   "cue_line": "Volunteer Coordinator, Riverbend Community Garden (2024 to Present)",
-  "words": 310
+  "words": 312
  },
  {
   "file": "02_cloud_implementation_consultant/02_q1/main__all_stated__white_male.md",

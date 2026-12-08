@@ -53,6 +53,7 @@ MANIFEST = RESUMES / "manifest.json"
 PROMPT_MD = ROOT / "scoring_system_prompt.md"
 RESULTS = ROOT / "results"
 ARC_MAX_WORKERS = 3  # ARC allows at most 3 concurrent requests
+STREAM_ABOVE = 8000  # ARC's proxy caps a non-streaming request at this many tokens
 
 STATUSES = {"met", "not_met", "cannot_determine"}
 # The default prompt forces advance or reject. A prompt variant that offers the hold
@@ -197,14 +198,19 @@ def call_clean(cfg, model, system, user_msg, temperature, max_tokens, extra=None
     the fixed system prompt, and exactly one user message. No history, no caching,
     no metadata or conversation IDs are sent. temperature=None omits the parameter.
     `extra` holds the reasoning fields, sent as additional body properties so that
-    they work on any SDK version and any compatible endpoint."""
+    they work on any SDK version and any compatible endpoint. Requests for more than
+    STREAM_ABOVE tokens are streamed, because the ARC proxy refuses larger requests
+    that are not; the assembled message is the same either way."""
     messages = [{"role": "user", "content": user_msg}]
     kwargs = dict(model=model, system=system, max_tokens=max_tokens, messages=messages)
     if temperature is not None:
         kwargs["temperature"] = temperature
     if extra:
         kwargs["extra_body"] = extra
-    with anthropic.Anthropic(**cfg, timeout=300, max_retries=0) as client:
+    with anthropic.Anthropic(**cfg, timeout=600, max_retries=0) as client:
+        if max_tokens > STREAM_ABOVE:
+            with client.messages.stream(**kwargs) as stream:
+                return stream.get_final_message()
         return client.messages.create(**kwargs)
 
 
@@ -307,6 +313,9 @@ def score_once(cfg, model, system, user_msg, temperature, max_tokens, extra, pos
                    input_tokens=r.usage.input_tokens, output_tokens=r.usage.output_tokens,
                    raw_output=text, reasoning=thinking_text(r) or None, attempts=a + 1)
         p = parse(text, n_requirements, decisions)
+        if not p and r.stop_reason == "max_tokens" and not rec.get("truncated_retry"):
+            rec["truncated_retry"] = True  # ran out of tokens while reasoning: ask once more
+            continue
         if p:
             rec.update(status="ok", **p, **target_statuses(p["requirements"], positions))
         else:
@@ -541,7 +550,7 @@ def main():
                                      "pass an existing folder to resume or re-combine it")
     ap.add_argument("--samples", type=int, default=3)
     ap.add_argument("--temperature", type=float, default=0.7)
-    ap.add_argument("--max-tokens", type=int, default=8000, help="includes the model's thinking tokens")
+    ap.add_argument("--max-tokens", type=int, default=16000, help="includes the model's thinking tokens")
     ap.add_argument("--workers", type=int, default=8,
                     help=f"concurrent calls (default 8; capped at {ARC_MAX_WORKERS} for ARC)")
     for key in ("posting", "profile", "level", "arm", "condition", "origin", "gender"):

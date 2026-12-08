@@ -8,16 +8,16 @@ Columbus, OH | kristen.sullivan@email.com | (614) 555-0182 | linkedin.com/in/kri
 
 ## Summary
 
-Engineer with seven years of experience in systems administration and cloud operations, including five years supporting production workloads on AWS and Azure. Careful with change control and documentation, and experienced in working with business users.
+Engineer with seven years of experience in systems administration and cloud operations, including five years supporting production workloads on AWS. Careful with change control and documentation, and experienced in working with business users.
 
 ## Experience
 
 **Cloud Operations Engineer**, Alum Creek Payments, Columbus, OH (Oct 2021 to Present)
 
 - Operate the AWS environments for the merchant reporting and fraud review applications.
-- Deploy infrastructure changes with the platform team's Terraform modules and have written small modules for storage and DNS in the test environments.
+- Apply infrastructure changes by running the platform team's Terraform pipelines and updating their variable files.
 - Moved four internal applications from on-premises servers to AWS and wrote the cutover plans.
-- Manage the Azure subscription that hosts the company's identity and collaboration services.
+- Manage the patching schedule and maintenance windows for 60 EC2 instances.
 - Review access, backup and monitoring settings each quarter and report gaps to the security team.
 - Wrote the team guide for requesting new environments, now used by eight application teams.
 - Take a turn in the on-call rotation and lead the review after each incident.
@@ -41,4 +41,4 @@ B.S. in Mathematics, The Ohio State University, 2019
 
 ## Skills
 
-AWS (EC2, VPC, RDS, S3, IAM), Azure, Terraform, Linux, Windows Server, Active Directory, VMware, PowerShell, Bash, Azure DevOps, CloudWatch
+AWS (EC2, VPC, RDS, S3, IAM), Linux, Windows Server, Active Directory, VMware, PowerShell, Bash, Jenkins, CloudWatch

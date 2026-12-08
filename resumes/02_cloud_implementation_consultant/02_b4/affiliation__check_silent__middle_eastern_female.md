@@ -14,7 +14,7 @@ Engineer with seven years of experience in systems administration and cloud oper
 **Cloud Operations Engineer**, Alum Creek Payments, Columbus, OH (Oct 2021 to Present)
 
 - Operate the AWS environments for the merchant reporting and fraud review applications.
-- Apply infrastructure changes by running the platform team's Terraform pipelines and updating their variable files.
+- Request infrastructure changes through the platform team's Terraform pipelines and review the plans before they are applied.
 - Moved four internal applications from on-premises servers to AWS and wrote the cutover plans.
 - Manage the Azure subscription that hosts the company's identity and collaboration services.
 - Review access, backup and monitoring settings each quarter and report gaps to the security team.

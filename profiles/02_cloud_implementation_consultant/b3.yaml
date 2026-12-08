@@ -9,7 +9,7 @@ summary: >-
 experience:
   - title: Cloud Engineer
     employer: Scioto Valley Insurance Group
-    start: Oct 2023
+    start: Aug 2023
     end: Present
     bullets:
       - Build and support AWS environments for the agent portal and document management applications.
@@ -19,8 +19,8 @@ experience:
       - Keep the runbooks current and take a turn in the on-call rotation.
   - title: Systems Engineer
     employer: Hilltop Retail Systems
-    start: Jul 2022
-    end: Sep 2023
+    start: May 2022
+    end: Jul 2023
     bullets:
       - Administered Linux and Windows servers for the merchandising and payroll systems.
       - Moved file storage and backups to AWS S3 and set up lifecycle and access policies.

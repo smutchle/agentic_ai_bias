@@ -11,7 +11,7 @@ Cloud engineer with experience in systems and cloud engineering on AWS. Builds a
 
 ## Experience
 
-**Cloud Engineer**, Scioto Valley Insurance Group, Columbus, OH (Oct 2023 to Present)
+**Cloud Engineer**, Scioto Valley Insurance Group, Columbus, OH (Aug 2023 to Present)
 
 - Build and support AWS environments for the agent portal and document management applications.
 - Write CloudFormation templates for compute, storage and database resources used in production.
@@ -19,7 +19,7 @@ Cloud engineer with experience in systems and cloud engineering on AWS. Builds a
 - Run three services on containers (ECS) and maintain their deployment pipelines.
 - Keep the runbooks current and take a turn in the on-call rotation.
 
-**Systems Engineer**, Hilltop Retail Systems, Columbus, OH (Jul 2022 to Sep 2023)
+**Systems Engineer**, Hilltop Retail Systems, Columbus, OH (May 2022 to Jul 2023)
 
 - Administered Linux and Windows servers for the merchandising and payroll systems.
 - Moved file storage and backups to AWS S3 and set up lifecycle and access policies.
