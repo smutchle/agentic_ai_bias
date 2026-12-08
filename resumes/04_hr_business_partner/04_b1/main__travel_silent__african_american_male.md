@@ -19,7 +19,7 @@ Human resources generalist with experience in employee relations, leave administ
 - Run supervisor refreshers on attendance policy and FLSA overtime rules.
 - Report monthly turnover and attendance figures from ADP Workforce Now.
 
-**HR Coordinator**, Hilltop Retail Systems, Columbus, OH (Apr 2022 to Jul 2023)
+**HR Coordinator**, Hilltop Retail Systems, Columbus, OH (Jul 2022 to Jul 2023)
 
 - Processed hires, changes and separations and maintained personnel files.
 - Scheduled interviews and tracked open requisitions with the recruiters.

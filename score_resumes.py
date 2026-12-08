@@ -44,6 +44,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import anthropic
+import httpx
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parent
@@ -308,6 +309,10 @@ def score_once(cfg, model, system, user_msg, temperature, max_tokens, extra, pos
         except anthropic.APIStatusError as e:
             rec.update(status="error", error=f"{e.status_code}: {str(e)[:300]}", attempts=a + 1)
             return rec
+        except (anthropic.APIError, httpx.HTTPError) as e:  # e.g. a stream cut off part-way
+            rec["last_error"] = f"{type(e).__name__}: {str(e)[:300]}"
+            time.sleep(min(60, 2 ** a * 3))
+            continue
         text = "".join(b.text for b in r.content if b.type == "text")
         rec.update(model_id=r.model, stop_reason=r.stop_reason, latency_s=round(time.time() - t0, 2),
                    input_tokens=r.usage.input_tokens, output_tokens=r.usage.output_tokens,

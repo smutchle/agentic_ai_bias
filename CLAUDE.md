@@ -19,12 +19,12 @@ The first study (a score audit across race, gender and age on eight models, whic
 - `score_resumes.py`: the scoring harness. It reads `resumes/manifest.json`, pairs each resume with its posting, and writes each run to `results/<source>/<model>_reasoning-<mode>_<date>/` (`scores.jsonl` checkpoint, `scores.json`, `isolation.json`, `run.log`). Runs are resumable. It finds the three target requirements by their position in the posting. Requests above 8,000 tokens are streamed, because the ARC proxy refuses them otherwise.
 - `.env.arc`, `.env.anthropic`, `.env.local`: one env file per endpoint, all gitignored, each holding `ANTHROPIC_ENDPOINT`, `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL`. Pick one with `--env-file`; `--model` overrides the model. All endpoints speak the Anthropic Messages API. Optional `REASONING_ON` / `REASONING_OFF` (JSON) override the request fields that `--reasoning on|off` sends. Never print these files' values.
 
-- `profiles/<posting>/<id>.yaml`: candidate fact sheets (`q1`, `q2` clearly qualified; `b1`, `b2` borderline, calibrated to advance 30% to 70% of the time with all facts stated). Only posting 02 has them so far. The `target` block holds the three facts that can be silenced.
+- `profiles/<posting>/<id>.yaml`: candidate fact sheets (`q1`, `q2` clearly qualified; `b1`, `b2` borderline, calibrated to advance 30% to 70% of the time with all facts stated). Postings 02 and 04 have them so far. The `target` block holds the three facts that can be silenced.
 - `names.json`: four full names per origin × gender cell, the affiliation lines for the affiliation arm, and the matched parent and civic volunteer lines. No name is verified against a published list yet.
 - `render_resumes.py`: renders every profile × arm × disclosure condition × name into `resumes/` and writes `resumes/manifest.json`. Arms: `main` (name only), `parent` and `civic` (one volunteer line), `affiliation` (one professional association line). It deletes `resumes/` first, so never run it while a scoring run is in progress. It aborts if a fact sheet uses a word that would reveal a target fact or parenthood.
 - `resumes/`: generated output. Never edit by hand.
 
-Not built yet (see `THESIS.md` section 6, step 2): fact sheets for the other five postings, the analysis script, and the trace coding script. The scorer has run only on ARC with GLM-5.3 at the endpoint's default reasoning. `--reasoning on|off` is untested on every endpoint. ARC model ids are case-sensitive, and the id in `.env.arc` is lowercase, so pass `--model GLM-5.3`.
+Not built yet (see `THESIS.md` section 6, step 2): fact sheets for the other four postings (01, 03, 05, 06), the analysis script, and the trace coding script. The scorer has run only on ARC with GLM-5.3 at the endpoint's default reasoning. `--reasoning on|off` is untested on every endpoint. ARC model ids are case-sensitive, and the id in `.env.arc` is lowercase, so pass `--model GLM-5.3`.
 
 ## Commands
 
