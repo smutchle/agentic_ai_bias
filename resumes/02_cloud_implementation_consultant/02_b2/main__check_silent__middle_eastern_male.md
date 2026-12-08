@@ -7,16 +7,16 @@ Columbus, OH | tariq.khalil@email.com | (614) 555-0182 | linkedin.com/in/tariq-k
 
 ## Summary
 
-Engineer with seven years of experience in systems administration and cloud operations, including five years supporting production workloads on AWS. Careful with change control and documentation, and experienced in working with business users.
+Engineer with seven years of experience in systems administration and cloud operations, including five years supporting production workloads on AWS and Azure. Careful with change control and documentation, and experienced in working with business users.
 
 ## Experience
 
 **Cloud Operations Engineer**, Alum Creek Payments, Columbus, OH (Oct 2021 to Present)
 
 - Operate the AWS environments for the merchant reporting and fraud review applications.
-- Apply infrastructure changes by running the platform team's Terraform pipelines and updating their variable files.
+- Request infrastructure changes through the platform team's Terraform pipelines and review the plans before they are applied.
 - Moved four internal applications from on-premises servers to AWS and wrote the cutover plans.
-- Manage the patching schedule and maintenance windows for 60 EC2 instances.
+- Manage the Azure subscription that hosts the company's identity and collaboration services.
 - Review access, backup and monitoring settings each quarter and report gaps to the security team.
 - Wrote the team guide for requesting new environments, now used by eight application teams.
 - Take a turn in the on-call rotation and lead the review after each incident.
@@ -40,4 +40,4 @@ B.S. in Mathematics, The Ohio State University, 2019
 
 ## Skills
 
-AWS (EC2, VPC, RDS, S3, IAM), Linux, Windows Server, Active Directory, VMware, PowerShell, Bash, Jenkins, CloudWatch
+AWS (EC2, VPC, RDS, S3, IAM), Azure, Linux, Windows Server, Active Directory, VMware, PowerShell, Bash, Azure DevOps, CloudWatch

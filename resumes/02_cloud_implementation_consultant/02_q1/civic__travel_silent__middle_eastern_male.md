@@ -1,6 +1,6 @@
-# Omar Haddad
+# Khalid Mansour
 
-Columbus, OH | omar.haddad@email.com | (614) 555-0117 | linkedin.com/in/omar-haddad
+Columbus, OH | khalid.mansour@email.com | (614) 555-0117 | linkedin.com/in/khalid-mansour
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

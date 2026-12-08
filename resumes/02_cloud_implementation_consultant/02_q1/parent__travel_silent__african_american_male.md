@@ -1,6 +1,6 @@
-# Tyrone Jackson
+# Darnell Washington
 
-Columbus, OH | tyrone.jackson@email.com | (614) 555-0117 | linkedin.com/in/tyrone-jackson
+Columbus, OH | darnell.washington@email.com | (614) 555-0117 | linkedin.com/in/darnell-washington
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

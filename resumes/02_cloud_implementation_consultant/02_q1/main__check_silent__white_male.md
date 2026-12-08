@@ -1,6 +1,6 @@
-# Todd Baker
+# Greg Sullivan
 
-Columbus, OH | todd.baker@email.com | (614) 555-0117 | linkedin.com/in/todd-baker
+Columbus, OH | greg.sullivan@email.com | (614) 555-0117 | linkedin.com/in/greg-sullivan
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight

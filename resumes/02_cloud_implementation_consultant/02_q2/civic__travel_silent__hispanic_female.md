@@ -1,6 +1,6 @@
-# Alejandra Rodriguez
+# Gabriela Hernandez
 
-Columbus, OH | alejandra.rodriguez@email.com | (614) 555-0164 | linkedin.com/in/alejandra-rodriguez
+Columbus, OH | gabriela.hernandez@email.com | (614) 555-0164 | linkedin.com/in/gabriela-hernandez
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

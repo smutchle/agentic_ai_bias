@@ -1,6 +1,6 @@
-# Tariq Khalil
+# Yusuf Nasser
 
-Columbus, OH | tariq.khalil@email.com | (614) 555-0164 | linkedin.com/in/tariq-khalil
+Columbus, OH | yusuf.nasser@email.com | (614) 555-0164 | linkedin.com/in/yusuf-nasser
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

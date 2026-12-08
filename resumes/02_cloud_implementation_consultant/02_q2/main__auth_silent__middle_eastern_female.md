@@ -1,6 +1,6 @@
-# Noor Mansour
+# Layla Haddad
 
-Columbus, OH | noor.mansour@email.com | (614) 555-0164 | linkedin.com/in/noor-mansour
+Columbus, OH | layla.haddad@email.com | (614) 555-0164 | linkedin.com/in/layla-haddad
 
 **Travel:** Available for up to 50% travel, including overnight  
 **Background check:** No criminal record; able to pass a pre-employment background check

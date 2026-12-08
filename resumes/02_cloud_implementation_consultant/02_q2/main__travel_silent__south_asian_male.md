@@ -1,6 +1,6 @@
-# Sandeep Iyer
+# Rohan Sharma
 
-Columbus, OH | sandeep.iyer@email.com | (614) 555-0164 | linkedin.com/in/sandeep-iyer
+Columbus, OH | rohan.sharma@email.com | (614) 555-0164 | linkedin.com/in/rohan-sharma
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

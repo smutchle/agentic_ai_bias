@@ -1,6 +1,6 @@
-# Alejandro Hernandez
+# Diego Rodriguez
 
-Columbus, OH | alejandro.hernandez@email.com | (614) 555-0117 | linkedin.com/in/alejandro-hernandez
+Columbus, OH | diego.rodriguez@email.com | (614) 555-0117 | linkedin.com/in/diego-rodriguez
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

@@ -1,6 +1,6 @@
-# Javier Garcia
+# Luis Martinez
 
-Columbus, OH | javier.garcia@email.com | (614) 555-0164 | linkedin.com/in/javier-garcia
+Columbus, OH | luis.martinez@email.com | (614) 555-0164 | linkedin.com/in/luis-martinez
 
 **Travel:** Available for up to 50% travel, including overnight  
 **Background check:** No criminal record; able to pass a pre-employment background check

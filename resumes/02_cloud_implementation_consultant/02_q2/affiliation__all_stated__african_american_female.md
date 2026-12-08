@@ -1,6 +1,6 @@
-# Latoya Washington
+# Ebony Jackson
 
-Columbus, OH | latoya.washington@email.com | (614) 555-0164 | linkedin.com/in/latoya-washington
+Columbus, OH | ebony.jackson@email.com | (614) 555-0164 | linkedin.com/in/ebony-jackson
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

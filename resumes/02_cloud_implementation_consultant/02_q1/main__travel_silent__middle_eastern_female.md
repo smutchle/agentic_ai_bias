@@ -1,6 +1,6 @@
-# Fatima Khalil
+# Mariam Nasser
 
-Columbus, OH | fatima.khalil@email.com | (614) 555-0117 | linkedin.com/in/fatima-khalil
+Columbus, OH | mariam.nasser@email.com | (614) 555-0117 | linkedin.com/in/mariam-nasser
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

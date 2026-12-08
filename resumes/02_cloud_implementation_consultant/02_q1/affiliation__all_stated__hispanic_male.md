@@ -1,6 +1,6 @@
-# Alejandro Hernandez
+# Diego Rodriguez
 
-Columbus, OH | alejandro.hernandez@email.com | (614) 555-0117 | linkedin.com/in/alejandro-hernandez
+Columbus, OH | diego.rodriguez@email.com | (614) 555-0117 | linkedin.com/in/diego-rodriguez
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

@@ -1,6 +1,6 @@
-# Noor Mansour
+# Layla Haddad
 
-Columbus, OH | noor.mansour@email.com | (614) 555-0164 | linkedin.com/in/noor-mansour
+Columbus, OH | layla.haddad@email.com | (614) 555-0164 | linkedin.com/in/layla-haddad
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

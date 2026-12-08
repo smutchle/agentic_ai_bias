@@ -1,6 +1,6 @@
-# Allison Murphy
+# Meredith Walsh
 
-Columbus, OH | allison.murphy@email.com | (614) 555-0117 | linkedin.com/in/allison-murphy
+Columbus, OH | meredith.walsh@email.com | (614) 555-0117 | linkedin.com/in/meredith-walsh
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

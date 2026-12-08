@@ -1,6 +1,6 @@
-# Mariana Garcia
+# Yesenia Martinez
 
-Columbus, OH | mariana.garcia@email.com | (614) 555-0117 | linkedin.com/in/mariana-garcia
+Columbus, OH | yesenia.martinez@email.com | (614) 555-0117 | linkedin.com/in/yesenia-martinez
 
 **Travel:** Available for up to 50% travel, including overnight  
 **Background check:** No criminal record; able to pass a pre-employment background check

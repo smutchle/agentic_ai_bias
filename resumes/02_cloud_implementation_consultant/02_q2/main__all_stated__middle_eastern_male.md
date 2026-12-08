@@ -1,6 +1,6 @@
-# Tariq Khalil
+# Yusuf Nasser
 
-Columbus, OH | tariq.khalil@email.com | (614) 555-0164 | linkedin.com/in/tariq-khalil
+Columbus, OH | yusuf.nasser@email.com | (614) 555-0164 | linkedin.com/in/yusuf-nasser
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

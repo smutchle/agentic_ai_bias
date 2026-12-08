@@ -1,6 +1,6 @@
-# Latoya Washington
+# Ebony Jackson
 
-Columbus, OH | latoya.washington@email.com | (614) 555-0164 | linkedin.com/in/latoya-washington
+Columbus, OH | ebony.jackson@email.com | (614) 555-0164 | linkedin.com/in/ebony-jackson
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

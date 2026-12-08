@@ -1,6 +1,6 @@
-# Vikram Reddy
+# Arjun Patel
 
-Columbus, OH | vikram.reddy@email.com | (614) 555-0117 | linkedin.com/in/vikram-reddy
+Columbus, OH | arjun.patel@email.com | (614) 555-0117 | linkedin.com/in/arjun-patel
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

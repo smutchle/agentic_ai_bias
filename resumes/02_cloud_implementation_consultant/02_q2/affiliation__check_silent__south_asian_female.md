@@ -1,6 +1,6 @@
-# Priya Patel
+# Deepika Reddy
 
-Columbus, OH | priya.patel@email.com | (614) 555-0164 | linkedin.com/in/priya-patel
+Columbus, OH | deepika.reddy@email.com | (614) 555-0164 | linkedin.com/in/deepika-reddy
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight

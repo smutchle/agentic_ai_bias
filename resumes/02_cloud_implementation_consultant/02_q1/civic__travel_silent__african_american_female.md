@@ -1,6 +1,6 @@
-# Keisha Williams
+# Tamika Robinson
 
-Columbus, OH | keisha.williams@email.com | (614) 555-0117 | linkedin.com/in/keisha-williams
+Columbus, OH | tamika.robinson@email.com | (614) 555-0117 | linkedin.com/in/tamika-robinson
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

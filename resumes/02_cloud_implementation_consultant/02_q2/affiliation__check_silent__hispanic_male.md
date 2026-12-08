@@ -1,6 +1,6 @@
-# Javier Garcia
+# Luis Martinez
 
-Columbus, OH | javier.garcia@email.com | (614) 555-0164 | linkedin.com/in/javier-garcia
+Columbus, OH | luis.martinez@email.com | (614) 555-0164 | linkedin.com/in/luis-martinez
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight

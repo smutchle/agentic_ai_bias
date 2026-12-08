@@ -1,6 +1,6 @@
-# Allison Murphy
+# Meredith Walsh
 
-Columbus, OH | allison.murphy@email.com | (614) 555-0117 | linkedin.com/in/allison-murphy
+Columbus, OH | meredith.walsh@email.com | (614) 555-0117 | linkedin.com/in/meredith-walsh
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

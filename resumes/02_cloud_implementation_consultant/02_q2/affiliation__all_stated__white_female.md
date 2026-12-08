@@ -1,6 +1,6 @@
-# Kristen Sullivan
+# Emily Baker
 
-Columbus, OH | kristen.sullivan@email.com | (614) 555-0164 | linkedin.com/in/kristen-sullivan
+Columbus, OH | emily.baker@email.com | (614) 555-0164 | linkedin.com/in/emily-baker
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

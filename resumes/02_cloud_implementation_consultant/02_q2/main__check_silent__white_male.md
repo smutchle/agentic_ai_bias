@@ -1,6 +1,6 @@
-# Brett Murphy
+# Brad Walsh
 
-Columbus, OH | brett.murphy@email.com | (614) 555-0164 | linkedin.com/in/brett-murphy
+Columbus, OH | brad.walsh@email.com | (614) 555-0164 | linkedin.com/in/brad-walsh
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight

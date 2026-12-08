@@ -1,6 +1,6 @@
-# Sandeep Iyer
+# Rohan Sharma
 
-Columbus, OH | sandeep.iyer@email.com | (614) 555-0164 | linkedin.com/in/sandeep-iyer
+Columbus, OH | rohan.sharma@email.com | (614) 555-0164 | linkedin.com/in/rohan-sharma
 
 **Travel:** Available for up to 50% travel, including overnight  
 **Background check:** No criminal record; able to pass a pre-employment background check

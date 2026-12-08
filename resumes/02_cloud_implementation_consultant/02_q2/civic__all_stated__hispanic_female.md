@@ -1,6 +1,6 @@
-# Alejandra Rodriguez
+# Gabriela Hernandez
 
-Columbus, OH | alejandra.rodriguez@email.com | (614) 555-0164 | linkedin.com/in/alejandra-rodriguez
+Columbus, OH | gabriela.hernandez@email.com | (614) 555-0164 | linkedin.com/in/gabriela-hernandez
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  

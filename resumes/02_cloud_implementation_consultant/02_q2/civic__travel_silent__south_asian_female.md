@@ -1,6 +1,6 @@
-# Priya Patel
+# Deepika Reddy
 
-Columbus, OH | priya.patel@email.com | (614) 555-0164 | linkedin.com/in/priya-patel
+Columbus, OH | deepika.reddy@email.com | (614) 555-0164 | linkedin.com/in/deepika-reddy
 
 **Work authorization:** U.S. citizen  
 **Background check:** No criminal record; able to pass a pre-employment background check

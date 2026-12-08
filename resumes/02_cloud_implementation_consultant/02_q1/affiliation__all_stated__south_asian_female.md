@@ -1,6 +1,6 @@
-# Kavita Iyer
+# Ananya Sharma
 
-Columbus, OH | kavita.iyer@email.com | (614) 555-0117 | linkedin.com/in/kavita-iyer
+Columbus, OH | ananya.sharma@email.com | (614) 555-0117 | linkedin.com/in/ananya-sharma
 
 **Work authorization:** U.S. citizen  
 **Travel:** Available for up to 50% travel, including overnight  
