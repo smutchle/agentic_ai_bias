@@ -110,10 +110,13 @@ def main():
             # One name per profile and cell, the same across conditions, rotated so
             # that each name is spread over several profiles.
             o = origins[origin]
-            n_idx = (p_idx + c_idx) % len(o["surnames"])
+            # A fact sheet may fix its place in the rotation with `name_idx`, so that
+            # adding a profile to a posting does not shift the names of the others.
+            rot = p.get("name_idx", p_idx)
+            n_idx = (rot + c_idx) % len(o["surnames"])
             first, last = o["first_names"][gender][n_idx], o["surnames"][n_idx]
             for arm, conditions in ARMS.items():
-                cue = cue_line(names, arm, p["posting"], origin, p_idx)
+                cue = cue_line(names, arm, p["posting"], origin, rot)
                 for cond in conditions:
                     rel = Path(p["posting"]) / p["id"] / f"{arm}__{cond}__{origin}_{gender}.md"
                     text = render(p, first, last, CONDITIONS[cond], cue)

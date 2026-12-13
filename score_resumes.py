@@ -37,6 +37,7 @@ import re
 import statistics
 import string
 import sys
+import queue
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -144,6 +145,18 @@ def endpoint_config(args):
             base = base[:-len(suffix)]
     # Ollama needs no key, but the SDK refuses to send a request without one.
     key = os.environ.get("ANTHROPIC_API_KEY", "").strip() or "no-key"
+    args.keys = [key]
+    if getattr(args, "key_var", None):
+        # e.g. ARC_API_KEY_2, so that runs do not share one key's quota. A comma-separated
+        # list (ARC_API_KEY_1,ARC_API_KEY_2) spreads one run over several keys, with at
+        # most ARC_MAX_WORKERS requests in flight on each.
+        args.keys = []
+        for var in args.key_var.split(","):
+            k = os.environ.get(var.strip(), "").strip()
+            if not k:
+                raise SystemExit(f"{var} is not set in {env_file.name}")
+            args.keys.append(k)
+        key = args.keys[0]
     model = (args.model or os.environ["ANTHROPIC_MODEL"]).strip()
     return {"base_url": base, "api_key": key}, model, ep
 
@@ -370,8 +383,15 @@ def run(args):
     extra = reasoning_fields(args.reasoning, source)
     run_dir = resolve_run_dir(args, model, source)
     run_dir.mkdir(parents=True, exist_ok=True)
-    if source == "ARC" and args.workers > ARC_MAX_WORKERS:
-        args.workers = ARC_MAX_WORKERS
+    per_key = min(args.workers, ARC_MAX_WORKERS) if source == "ARC" else args.workers
+    if len(args.keys) > 1:
+        args.workers = per_key * len(args.keys)
+    elif source == "ARC":
+        args.workers = per_key
+    key_slots = queue.Queue()  # one token per request slot; a call holds a token while it runs
+    for k in args.keys:
+        for _ in range(per_key):
+            key_slots.put(k)
     sys.stdout = Tee(run_dir / "run.log")
     print(f"=== {datetime.now(timezone.utc).isoformat()}  model={model}  endpoint={endpoint}\n"
           f"run dir: {run_dir.relative_to(ROOT) if run_dir.is_relative_to(ROOT) else run_dir}\n"
@@ -398,7 +418,7 @@ def run(args):
                 done.add((r["item_id"], r["sample"]))
     jobs = [(it, s) for it in items for s in range(args.samples) if (it["item_id"], s) not in done]
     print(f"{len(items)} resumes x {args.samples} samples; {len(done)} already done; {len(jobs)} to run "
-          f"(temperature={args.temperature}, workers={args.workers})", flush=True)
+          f"(temperature={args.temperature}, workers={args.workers}, keys={len(args.keys)})", flush=True)
 
     lock = threading.Lock()
     n_done = [0]
@@ -408,7 +428,13 @@ def run(args):
         posting_text, positions, n_req = postings[it["posting"]]
         msg = template.replace("<job_posting>", posting_text).replace(
             "<resume>", (RESUMES / it["file"]).read_text())
-        rec = score_once(cfg, model, system, msg, args.temperature, args.max_tokens, extra, (positions, n_req))
+        k = key_slots.get()
+        try:
+            rec = score_once(dict(cfg, api_key=k), model, system, msg, args.temperature, args.max_tokens, extra,
+                             (positions, n_req))
+        finally:
+            key_slots.put(k)
+        rec["key_slot"] = args.keys.index(k) + 1  # which key carried the call (its position, never its value)
         rec.update(item_id=it["item_id"], sample=s)
         with lock:
             with ckpt.open("a") as f:
@@ -557,6 +583,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--env-file", default=".env", help="endpoint settings, e.g. .env.arc (default: .env)")
     ap.add_argument("--model", help="override ANTHROPIC_MODEL from the env file")
+    ap.add_argument("--key-var", help="name of the env-file variable that holds the API key "
+                                      "(default: ANTHROPIC_API_KEY), e.g. ARC_API_KEY_2; a comma-separated "
+                                      "list spreads the run over several keys, --workers on each")
     ap.add_argument("--source", choices=["ARC", "anthropic", "ollama"],
                     help="override the source inferred from ANTHROPIC_ENDPOINT")
     ap.add_argument("--reasoning", choices=["default", "on", "off"], default="default",

@@ -1,5 +1,7 @@
 # Progress log: getting to the pilot
 
+**If you are picking this up cold, read the section "2026-12-13: state and how to resume" at the end. It supersedes everything above it.**
+
 Working record for the push from the pretest (step 3) to the pilot launch (step 4). The design is in `CLAUDE.md`. Newest entries are at the bottom. If a session is lost, read "Current state" and "Next actions", then carry on.
 
 ## Standing instructions from the project lead (2026-12-11)
@@ -75,3 +77,52 @@ Being prepared now so that A or B can go ahead as soon as it is approved: a full
 2. If A: copy `calibration/2026-12-11/candidates_04/*.yaml` over `profiles/04_hr_business_partner/b1.yaml` to `b4.yaml` (mind the name order note in `calibration/2026-12-11/README.md`), decide whether posting 02 also gets a second pair (DeepSeek's authorization floor), update sections 4, 5.2 and step 4 of `CLAUDE.md`, run `python3 render_resumes.py`, check `./run_pilot.sh --dry-run`, pretest the parent and civic lines on posting 04, then `./run_pilot.sh`.
 3. When all three models finish: `python3 analyze_pilot.py results/ARC/*_pilot_<date>`. Do not look at name comparisons before then.
 4. Nothing is committed. Review `git status` and commit when ready.
+
+---
+
+## 2026-12-13: state and how to resume
+
+### Decisions by the project lead (2026-12-13)
+
+- **Option A, on both postings.** Four borderline profiles per posting. Every model scores the same resumes.
+- **The go or stop rule is computed on in-range profiles only.** A borderline profile is in range for a model and a fact if, under the reference name in the main arm, the model advanced it 10% to 90% of the time both with all facts stated and with that fact silent. The list is fixed before launch from reference-name pretest runs (`pilot_in_range.py` writes `pilot_in_range.json`). No call under any other name informs it.
+- **Samples.** 12 per item for a borderline profile on a model where it is in range for at least one fact; 3 otherwise; 3 for clearly qualified. About 5,760 calls per model, depending on the final in-range list. This call count is approved, and so is launching.
+- **Three ARC keys** (`ARC_API_KEY_1` to `_3` in `.env.arc`). One key per model, 10 concurrent each, so all three models run side by side. Keys are not stacked on one model.
+- **Deadline.** The VPN session that reaches ARC ends about 2026-12-14 22:00 UTC (23.5 hours from 22:30 UTC on 12-13). Runs are detached and resumable; anything unfinished continues with the same command once ARC is reachable again.
+
+### Code and files changed today (all uncommitted)
+
+- `score_resumes.py`: `--key-var NAME` takes the API key from that variable of the env file.
+- `render_resumes.py`: a fact sheet may carry `name_idx`, which fixes its place in the name and volunteer-line rotation. Every fact sheet now has one (`b1` 0, `b2` 1, `b3` 2, `b4` 3, `q1` 2, `q2` 3), so the names are the ones each profile was pretested under.
+- `profiles/04_hr_business_partner/b1.yaml` to `b4.yaml`: the four candidates from `calibration/2026-12-11/candidates_04/`, adopted. (`b3` shares a phone number with `b1`, and `b4` with `b2`, as pretested.)
+- `pilot_in_range.py` (new), `analyze_pilot.py` (contrasts use the in-range profiles; score contrasts use all borderline profiles), `run_pilot.sh` (one key per model, samples from `pilot_in_range.json`, three models in parallel).
+- `calibration/2026-12-13/`: `make_variants.py`, the round files and `round.sh`, copied from the scratch workspace.
+
+### Steps, in order. Tick each when done.
+
+1. [ ] **Round 8** (reference name, all stated and authorization silent, 12 samples): `results/ARC/vt-arc-llm_pretest-recalibration-8_2026-12-13` (five stronger posting 02 variants, `02_b1_ds_*` and `02_b2_ds_*`, defined in `calibration/2026-12-13/r8.py`) and `results/ARC/gpt-oss-120b_pretest-recalibration-8_2026-12-13` (eight weaker variants, `*_oss_*`).
+2. [ ] **Pick the posting 02 second pair** from round 8: two variants, one from `02_b1` and one from `02_b2`, that DeepSeek advances off the floor with authorization silent (target about 70% all stated). Write them to `profiles/02_cloud_implementation_consultant/b3.yaml` and `b4.yaml` with `id: 02_b3` / `02_b4` and `name_idx: 2` / `3`. If round 8 has no such pair, run one more round; if that fails too, go ahead with two borderline profiles on posting 02 and record that DeepSeek cannot test H1 there.
+3. [ ] **GPT-OSS.** If round 8 shows a weaker variant near its threshold, decide whether to add it; otherwise GPT-OSS runs on the same profiles and whatever is in range for it counts.
+4. [ ] `python3 render_resumes.py` (nothing may be scoring from `resumes/` at the time).
+5. [ ] **Final reference-name retests**, 12 samples, all three models, each on its own key:
+   - posting 02 `b3`, `b4`, main arm, four conditions;
+   - posting 02 `b1`, `b2` on GPT-OSS only if `gpt-oss-120b_pretest-02-main_2026-12-11` does not cover them;
+   - parent and civic arms on posting 04, all stated (step 3 check: each within 10 points of the main arm).
+6. [ ] `python3 pilot_in_range.py <model>=<run>,<run> ...` with, per model, the runs that scored the current text: `*_pretest-02-main-recalibrated_2026-12-11` (or `gpt-oss-120b_pretest-02-main_2026-12-11`), `*_pretest-04-four-borderline_2026-12-11`, and today's retest of `02_b3`/`02_b4`. It refuses a run whose resume text differs from the current one.
+7. [ ] `./run_pilot.sh --dry-run`, then `./run_pilot.sh`. Logs in `results/ARC/pilot_logs_<date>/`, run folders `results/ARC/<model>_pilot_<date>/`.
+8. [ ] Update `CLAUDE.md`: sections 4 and 5.2 (four borderline profiles), step 4 (rule on in-range profiles, sample counts, call count), section 7 (today's log), and the Files list.
+9. [ ] When all three logs say `MODEL DONE`: `python3 analyze_pilot.py results/ARC/*_pilot_<date>`. Do not look at name comparisons before then, and do not rerun `pilot_in_range.py`.
+
+### To resume an interrupted pilot
+
+```bash
+PILOT_DATE=<date in the run folder names> ./run_pilot.sh   # skips every call already in scores.jsonl
+tail -n 3 results/ARC/pilot_logs_<date>/*.log              # progress
+pgrep -af score_resumes                                    # is it still running?
+```
+
+Do not run `render_resumes.py` or `pilot_in_range.py` between a pilot's start and its analysis.
+
+### Log
+
+- 2026-12-13 22:20 UTC: round 8 started. Speed at 10 concurrent, from the run logs after 12 minutes: DeepSeek about 7 calls a minute, GPT-OSS about 12 (both slower than on 12-11). GLM-5.3 not yet measured today.
