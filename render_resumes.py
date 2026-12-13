@@ -8,7 +8,7 @@ plus resumes/manifest.json describing every file.
 
 Variants of one profile differ only in the name (with its email and LinkedIn
 handle), which target facts are printed, and the one cue line an arm adds (a
-professional affiliation, or a volunteer role). See THESIS.md.
+professional affiliation, or a volunteer role). See CLAUDE.md.
 
     python3 render_resumes.py            # rebuild everything (deletes resumes/)
 """

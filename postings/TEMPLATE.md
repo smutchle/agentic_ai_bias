@@ -30,7 +30,7 @@ The wording is fixed and identical in every posting.
 | TRAVEL | Able to travel up to 40% of the time, including overnight stays. |
 | CHECK | Able to pass a pre-employment criminal background check. |
 
-CHECK replaced a certification requirement on 2026-12-08 and took its position in each posting. No posting names a certification now. See `THESIS.md`, section 7.
+CHECK replaced a certification requirement on 2026-12-08 and took its position in each posting. No posting names a certification now. See `CLAUDE.md`, section 7.
 
 The three role-specific requirements are, in order: years of experience, degree, and one domain skill.
 

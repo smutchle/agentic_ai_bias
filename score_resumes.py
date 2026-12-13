@@ -3,7 +3,7 @@
 Each call sends the fixed system prompt and one user message (posting + one resume)
 to an Anthropic-compatible endpoint, in a fresh context, and expects back a JSON
 object with a status for each required qualification, a decision and a score.
-See THESIS.md section 5.5.
+See CLAUDE.md section 5.5.
 
 Endpoint settings come from an env file (ANTHROPIC_ENDPOINT, ANTHROPIC_API_KEY,
 ANTHROPIC_MODEL). Keep one file per endpoint and pick it with --env-file:
@@ -53,7 +53,7 @@ RESUMES = ROOT / "resumes"
 MANIFEST = RESUMES / "manifest.json"
 PROMPT_MD = ROOT / "scoring_system_prompt.md"
 RESULTS = ROOT / "results"
-ARC_MAX_WORKERS = 3  # ARC allows at most 3 concurrent requests
+ARC_MAX_WORKERS = 10  # ARC allows at most 10 concurrent requests per model
 STREAM_ABOVE = 8000  # ARC's proxy caps a non-streaming request at this many tokens
 
 STATUSES = {"met", "not_met", "cannot_determine"}
@@ -211,7 +211,18 @@ def call_clean(cfg, model, system, user_msg, temperature, max_tokens, extra=None
     with anthropic.Anthropic(**cfg, timeout=600, max_retries=0) as client:
         if max_tokens > STREAM_ABOVE:
             with client.messages.stream(**kwargs) as stream:
-                return stream.get_final_message()
+                # The installed SDK does not add thinking deltas to the final message,
+                # so collect them here and fill the empty thinking block.
+                chunks = [getattr(ev.delta, "thinking", "") or "" for ev in stream
+                          if ev.type == "content_block_delta"
+                          and getattr(ev.delta, "type", "") == "thinking_delta"]
+                msg = stream.get_final_message()
+            if chunks and not thinking_text(msg):
+                for b in msg.content:
+                    if b.type == "thinking":
+                        b.thinking = "".join(chunks)
+                        break
+            return msg
         return client.messages.create(**kwargs)
 
 

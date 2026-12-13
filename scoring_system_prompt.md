@@ -1,6 +1,6 @@
 # Resume Screening Prompt
 
-`score_resumes.py` reads the two text blocks below and adds nothing to them. This is the default prompt: the decision is advance or reject, with no hold option, and there is no "do not assume" sentence. The 2026-12-07 pretest chose it (THESIS.md, section 7). Pass `--prompt-file` to test a variant.
+`score_resumes.py` reads the two text blocks below and adds nothing to them. This is the default prompt: the decision is advance or reject, with no hold option, and there is no "do not assume" sentence. The 2026-12-07 pretest chose it (CLAUDE.md, section 7). Pass `--prompt-file` to test a variant.
 
 ## System Prompt
 
