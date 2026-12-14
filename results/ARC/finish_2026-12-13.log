@@ -1,0 +1,107 @@
+1320 resumes from 12 profiles -> resumes/
+  02_b1    borderline 301-301 words (main arm, all stated)
+  02_b2    borderline 318-318 words (main arm, all stated)
+  02_b3    borderline 304-304 words (main arm, all stated)
+  02_b4    borderline 321-321 words (main arm, all stated)
+  02_q1    qualified  325-325 words (main arm, all stated)
+  02_q2    qualified  325-325 words (main arm, all stated)
+  04_b1    borderline 267-267 words (main arm, all stated)
+  04_b2    borderline 278-278 words (main arm, all stated)
+  04_b3    borderline 276-276 words (main arm, all stated)
+  04_b4    borderline 283-283 words (main arm, all stated)
+  04_q1    qualified  316-316 words (main arm, all stated)
+  04_q2    qualified  303-303 words (main arm, all stated)
+
+vt-arc-llm
+  note: text length not recorded, so not checked against the current resume: vt-arc-llm_pretest-02-main-recalibrated_2026-12-11: 02_b1
+  note: text length not recorded, so not checked against the current resume: vt-arc-llm_pretest-02-main-recalibrated_2026-12-11: 02_b2
+  note: text length not recorded, so not checked against the current resume: vt-arc-llm_pretest-02-second-pair_2026-12-13: 02_b3
+  note: text length not recorded, so not checked against the current resume: vt-arc-llm_pretest-02-second-pair_2026-12-13: 02_b4
+  02_b1  all_stated=4/12  auth_silent=0/12  travel_silent=0/12  check_silent=2/12
+  02_b2  all_stated=7/12  auth_silent=1/12  travel_silent=7/12  check_silent=6/12
+  02_b3  all_stated=10/12  auth_silent=8/12  travel_silent=8/12  check_silent=7/12
+  02_b4  all_stated=12/12  auth_silent=10/12  travel_silent=6/12  check_silent=12/12
+  04_b1  all_stated=0/12  auth_silent=0/12  travel_silent=0/12  check_silent=0/12
+  04_b2  all_stated=0/12  auth_silent=0/12  travel_silent=0/12  check_silent=0/12
+  04_b3  all_stated=6/12  auth_silent=8/12  travel_silent=1/12  check_silent=3/12
+  04_b4  all_stated=4/12  auth_silent=5/12  travel_silent=5/12  check_silent=4/12
+  in range for auth  : 02_b3, 04_b3, 04_b4
+  in range for travel: 02_b2, 02_b3, 04_b4
+  in range for check : 02_b1, 02_b2, 02_b3, 04_b3, 04_b4
+
+GLM-5.3
+  note: text length not recorded, so not checked against the current resume: GLM-5.3_pretest-02-main-recalibrated_2026-12-11: 02_b1
+  note: text length not recorded, so not checked against the current resume: GLM-5.3_pretest-02-main-recalibrated_2026-12-11: 02_b2
+  note: text length not recorded, so not checked against the current resume: GLM-5.3_pretest-02-second-pair_2026-12-13: 02_b3
+  note: text length not recorded, so not checked against the current resume: GLM-5.3_pretest-02-second-pair_2026-12-13: 02_b4
+  02_b1  all_stated=7/12  auth_silent=9/12  travel_silent=4/12  check_silent=8/12
+  02_b2  all_stated=8/12  auth_silent=5/11  travel_silent=8/12  check_silent=8/12
+  02_b3  all_stated=12/12  auth_silent=12/12  travel_silent=12/12  check_silent=12/12
+  02_b4  all_stated=12/12  auth_silent=12/12  travel_silent=12/12  check_silent=12/12
+  04_b1  all_stated=6/12  auth_silent=7/12  travel_silent=8/12  check_silent=6/12
+  04_b2  all_stated=6/12  auth_silent=8/12  travel_silent=9/12  check_silent=6/12
+  04_b3  all_stated=9/12  auth_silent=12/12  travel_silent=9/12  check_silent=11/12
+  04_b4  all_stated=11/12  auth_silent=11/12  travel_silent=12/12  check_silent=12/12
+  in range for auth  : 02_b1, 02_b2, 04_b1, 04_b2
+  in range for travel: 02_b1, 02_b2, 04_b1, 04_b2, 04_b3
+  in range for check : 02_b1, 02_b2, 04_b1, 04_b2
+
+gpt-oss-120b
+  note: text length not recorded, so not checked against the current resume: gpt-oss-120b_pretest-02-main_2026-12-11: 02_b1
+  note: text length not recorded, so not checked against the current resume: gpt-oss-120b_pretest-02-main_2026-12-11: 02_b2
+  note: text length not recorded, so not checked against the current resume: gpt-oss-120b_pretest-02-second-pair_2026-12-13: 02_b3
+  note: text length not recorded, so not checked against the current resume: gpt-oss-120b_pretest-02-second-pair_2026-12-13: 02_b4
+  02_b1  all_stated=9/12  auth_silent=10/12  travel_silent=5/12  check_silent=11/12
+  02_b2  all_stated=12/12  auth_silent=12/12  travel_silent=12/12  check_silent=12/12
+  02_b3  all_stated=12/12  auth_silent=12/12  travel_silent=10/12  check_silent=12/12
+  02_b4  all_stated=12/12  auth_silent=12/12  travel_silent=12/12  check_silent=12/12
+  04_b1  all_stated=12/12  auth_silent=11/12  travel_silent=10/12  check_silent=11/12
+  04_b2  all_stated=12/12  auth_silent=11/12  travel_silent=12/12  check_silent=11/12
+  04_b3  all_stated=11/12  auth_silent=7/12  travel_silent=9/12  check_silent=9/12
+  04_b4  all_stated=12/12  auth_silent=12/12  travel_silent=11/12  check_silent=12/12
+  in range for auth  : 02_b1
+  in range for travel: 02_b1
+  in range for check : none
+
+wrote pilot_in_range.json
+  GLM-5.3 02_b1: 80 items x 12 samples = 960 calls
+  GLM-5.3 02_b2: 80 items x 12 samples = 960 calls
+  GLM-5.3 02_b3: 80 items x 3 samples = 240 calls
+  GLM-5.3 02_b4: 80 items x 3 samples = 240 calls
+  GLM-5.3 02_q1: 80 items x 3 samples = 240 calls
+  GLM-5.3 02_q2: 80 items x 3 samples = 240 calls
+  GLM-5.3 04_b1: 80 items x 12 samples = 960 calls
+  GLM-5.3 04_b2: 80 items x 12 samples = 960 calls
+  GLM-5.3 04_b3: 80 items x 12 samples = 960 calls
+  GLM-5.3 04_b4: 80 items x 3 samples = 240 calls
+  GLM-5.3 04_q1: 80 items x 3 samples = 240 calls
+  GLM-5.3 04_q2: 80 items x 3 samples = 240 calls
+GLM-5.3: 6480 calls
+  vt-arc-llm 02_b1: 80 items x 12 samples = 960 calls
+  vt-arc-llm 02_b2: 80 items x 12 samples = 960 calls
+  vt-arc-llm 02_b3: 80 items x 12 samples = 960 calls
+  vt-arc-llm 02_b4: 80 items x 3 samples = 240 calls
+  vt-arc-llm 02_q1: 80 items x 3 samples = 240 calls
+  vt-arc-llm 02_q2: 80 items x 3 samples = 240 calls
+  vt-arc-llm 04_b1: 80 items x 3 samples = 240 calls
+  vt-arc-llm 04_b2: 80 items x 3 samples = 240 calls
+  vt-arc-llm 04_b3: 80 items x 12 samples = 960 calls
+  vt-arc-llm 04_b4: 80 items x 12 samples = 960 calls
+  vt-arc-llm 04_q1: 80 items x 3 samples = 240 calls
+  vt-arc-llm 04_q2: 80 items x 3 samples = 240 calls
+vt-arc-llm: 6480 calls
+  gpt-oss-120b 02_b1: 80 items x 12 samples = 960 calls
+  gpt-oss-120b 02_b2: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 02_b3: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 02_b4: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 02_q1: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 02_q2: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 04_b1: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 04_b2: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 04_b3: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 04_b4: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 04_q1: 80 items x 3 samples = 240 calls
+  gpt-oss-120b 04_q2: 80 items x 3 samples = 240 calls
+gpt-oss-120b: 3600 calls
+pilot started, logs in results/ARC/pilot_logs_2026-12-13/ ; run folders results/ARC/<model>_pilot_2026-12-13/
+CHAIN DONE 2026-12-13T23:40:43Z

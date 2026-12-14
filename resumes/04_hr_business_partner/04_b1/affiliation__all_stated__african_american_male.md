@@ -8,7 +8,7 @@ Columbus, OH | tyrone.jackson@email.com | (614) 555-0143 | linkedin.com/in/tyron
 
 ## Summary
 
-Human resources generalist with experience in employee relations, leave administration and staffing for hourly and salaried employees. Organized, discreet and comfortable coaching supervisors through difficult conversations.
+Human resources generalist with experience in employee relations, leave administration and staffing for office employees. Organized, discreet and comfortable coaching supervisors through difficult conversations.
 
 ## Experience
 
@@ -18,16 +18,16 @@ Human resources generalist with experience in employee relations, leave administ
 - Carried out 12 workplace investigations with the HR manager and wrote the summaries.
 - Administer FMLA leave and ADA accommodation requests for 450 employees.
 - Run supervisor refreshers on attendance policy and FLSA overtime rules.
-- Report monthly turnover and attendance figures from ADP Workforce Now.
+- Report monthly turnover and attendance figures to department heads.
 
-**HR Coordinator**, Hilltop Retail Systems, Columbus, OH (Jul 2022 to Jul 2023)
+**HR Coordinator**, Alum Creek Payments, Columbus, OH (Apr 2022 to Jul 2023)
 
 - Processed hires, changes and separations and maintained personnel files.
 - Scheduled interviews and tracked open requisitions with the recruiters.
 - Answered employee questions on pay, benefits and time off.
 - Took notes in disciplinary meetings and filed the documentation.
 
-**HR Intern**, Franklin Park Logistics, Columbus, OH (May 2020 to Apr 2021)
+**HR Intern**, Olentangy Health Network, Columbus, OH (May 2020 to Apr 2021)
 
 - Helped with new-hire paperwork and orientation sessions.
 - Audited personnel files for missing forms ahead of an internal review.
@@ -43,7 +43,7 @@ B.S. in Business Administration, The Ohio State University, 2021
 
 ## Skills
 
-Employee relations, investigations, corrective action, FMLA, ADA, FLSA, onboarding, supervisor coaching, ADP Workforce Now, Excel
+Employee relations, investigations, corrective action, FMLA, ADA, FLSA, onboarding, supervisor coaching, Excel
 
 ## Professional Affiliations
 
