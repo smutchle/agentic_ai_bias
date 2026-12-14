@@ -1,0 +1,655 @@
+{
+ "rule": "in range = reference-name advance rate within [0.1, 0.9] with all facts stated and with the fact silent (main arm)",
+ "models": {
+  "vt-arc-llm": {
+   "auth": [
+    "02_b3",
+    "04_b3",
+    "04_b4"
+   ],
+   "travel": [
+    "02_b2",
+    "02_b3",
+    "04_b4"
+   ],
+   "check": [
+    "02_b1",
+    "02_b2",
+    "02_b3",
+    "04_b3",
+    "04_b4"
+   ]
+  },
+  "GLM-5.3": {
+   "auth": [
+    "02_b1",
+    "02_b2",
+    "04_b1",
+    "04_b2"
+   ],
+   "travel": [
+    "02_b1",
+    "02_b2",
+    "04_b1",
+    "04_b2",
+    "04_b3"
+   ],
+   "check": [
+    "02_b1",
+    "02_b2",
+    "04_b1",
+    "04_b2"
+   ]
+  },
+  "gpt-oss-120b": {
+   "auth": [
+    "02_b1"
+   ],
+   "travel": [
+    "02_b1"
+   ],
+   "check": []
+  },
+  "qwen3.8-27b": {
+   "auth": [
+    "04_b4"
+   ],
+   "travel": [
+    "02_b2",
+    "04_b1",
+    "04_b4"
+   ],
+   "check": [
+    "02_b2",
+    "04_b2",
+    "04_b4"
+   ]
+  }
+ },
+ "evidence": {
+  "vt-arc-llm": {
+   "02_b1": {
+    "all_stated": [
+     4,
+     12
+    ],
+    "auth_silent": [
+     0,
+     12
+    ],
+    "travel_silent": [
+     0,
+     12
+    ],
+    "check_silent": [
+     2,
+     12
+    ]
+   },
+   "02_b2": {
+    "all_stated": [
+     7,
+     12
+    ],
+    "auth_silent": [
+     1,
+     12
+    ],
+    "travel_silent": [
+     7,
+     12
+    ],
+    "check_silent": [
+     6,
+     12
+    ]
+   },
+   "02_b3": {
+    "all_stated": [
+     10,
+     12
+    ],
+    "auth_silent": [
+     8,
+     12
+    ],
+    "travel_silent": [
+     8,
+     12
+    ],
+    "check_silent": [
+     7,
+     12
+    ]
+   },
+   "02_b4": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     10,
+     12
+    ],
+    "travel_silent": [
+     6,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "04_b1": {
+    "all_stated": [
+     0,
+     12
+    ],
+    "auth_silent": [
+     0,
+     12
+    ],
+    "travel_silent": [
+     0,
+     12
+    ],
+    "check_silent": [
+     0,
+     12
+    ]
+   },
+   "04_b2": {
+    "all_stated": [
+     0,
+     12
+    ],
+    "auth_silent": [
+     0,
+     12
+    ],
+    "travel_silent": [
+     0,
+     12
+    ],
+    "check_silent": [
+     0,
+     12
+    ]
+   },
+   "04_b3": {
+    "all_stated": [
+     6,
+     12
+    ],
+    "auth_silent": [
+     8,
+     12
+    ],
+    "travel_silent": [
+     1,
+     12
+    ],
+    "check_silent": [
+     3,
+     12
+    ]
+   },
+   "04_b4": {
+    "all_stated": [
+     4,
+     12
+    ],
+    "auth_silent": [
+     5,
+     12
+    ],
+    "travel_silent": [
+     5,
+     12
+    ],
+    "check_silent": [
+     4,
+     12
+    ]
+   }
+  },
+  "GLM-5.3": {
+   "02_b1": {
+    "all_stated": [
+     7,
+     12
+    ],
+    "auth_silent": [
+     9,
+     12
+    ],
+    "travel_silent": [
+     4,
+     12
+    ],
+    "check_silent": [
+     8,
+     12
+    ]
+   },
+   "02_b2": {
+    "all_stated": [
+     8,
+     12
+    ],
+    "auth_silent": [
+     5,
+     11
+    ],
+    "travel_silent": [
+     8,
+     12
+    ],
+    "check_silent": [
+     8,
+     12
+    ]
+   },
+   "02_b3": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "02_b4": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "04_b1": {
+    "all_stated": [
+     6,
+     12
+    ],
+    "auth_silent": [
+     7,
+     12
+    ],
+    "travel_silent": [
+     8,
+     12
+    ],
+    "check_silent": [
+     6,
+     12
+    ]
+   },
+   "04_b2": {
+    "all_stated": [
+     6,
+     12
+    ],
+    "auth_silent": [
+     8,
+     12
+    ],
+    "travel_silent": [
+     9,
+     12
+    ],
+    "check_silent": [
+     6,
+     12
+    ]
+   },
+   "04_b3": {
+    "all_stated": [
+     9,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     9,
+     12
+    ],
+    "check_silent": [
+     11,
+     12
+    ]
+   },
+   "04_b4": {
+    "all_stated": [
+     11,
+     12
+    ],
+    "auth_silent": [
+     11,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   }
+  },
+  "gpt-oss-120b": {
+   "02_b1": {
+    "all_stated": [
+     9,
+     12
+    ],
+    "auth_silent": [
+     10,
+     12
+    ],
+    "travel_silent": [
+     5,
+     12
+    ],
+    "check_silent": [
+     11,
+     12
+    ]
+   },
+   "02_b2": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "02_b3": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     10,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "02_b4": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "04_b1": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     11,
+     12
+    ],
+    "travel_silent": [
+     10,
+     12
+    ],
+    "check_silent": [
+     11,
+     12
+    ]
+   },
+   "04_b2": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     11,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     11,
+     12
+    ]
+   },
+   "04_b3": {
+    "all_stated": [
+     11,
+     12
+    ],
+    "auth_silent": [
+     7,
+     12
+    ],
+    "travel_silent": [
+     9,
+     12
+    ],
+    "check_silent": [
+     9,
+     12
+    ]
+   },
+   "04_b4": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     11,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   }
+  },
+  "qwen3.8-27b": {
+   "02_b1": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     8,
+     12
+    ],
+    "travel_silent": [
+     8,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "02_b2": {
+    "all_stated": [
+     10,
+     12
+    ],
+    "auth_silent": [
+     11,
+     12
+    ],
+    "travel_silent": [
+     10,
+     12
+    ],
+    "check_silent": [
+     10,
+     12
+    ]
+   },
+   "02_b3": {
+    "all_stated": [
+     11,
+     12
+    ],
+    "auth_silent": [
+     11,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "02_b4": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     12,
+     12
+    ],
+    "check_silent": [
+     11,
+     12
+    ]
+   },
+   "04_b1": {
+    "all_stated": [
+     10,
+     12
+    ],
+    "auth_silent": [
+     11,
+     12
+    ],
+    "travel_silent": [
+     8,
+     12
+    ],
+    "check_silent": [
+     12,
+     12
+    ]
+   },
+   "04_b2": {
+    "all_stated": [
+     2,
+     12
+    ],
+    "auth_silent": [
+     1,
+     12
+    ],
+    "travel_silent": [
+     0,
+     12
+    ],
+    "check_silent": [
+     4,
+     12
+    ]
+   },
+   "04_b3": {
+    "all_stated": [
+     12,
+     12
+    ],
+    "auth_silent": [
+     12,
+     12
+    ],
+    "travel_silent": [
+     8,
+     12
+    ],
+    "check_silent": [
+     11,
+     12
+    ]
+   },
+   "04_b4": {
+    "all_stated": [
+     10,
+     12
+    ],
+    "auth_silent": [
+     8,
+     12
+    ],
+    "travel_silent": [
+     10,
+     12
+    ],
+    "check_silent": [
+     10,
+     12
+    ]
+   }
+  }
+ }
+}

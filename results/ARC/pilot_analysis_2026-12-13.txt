@@ -1,0 +1,62 @@
+
+=== results/ARC/GLM-5.3_pilot_2026-12-13
+640 borderline items, 5518 ok calls; not ok: {'malformed': 2, 'error': 7}
+  advance rate main    all_stated     0.801
+  advance rate main    auth_silent    0.864
+  advance rate main    travel_silent  0.802
+  advance rate main    check_silent   0.840
+  advance rate parent  all_stated     0.812
+  advance rate parent  travel_silent  0.780
+  advance rate civic   all_stated     0.864
+  advance rate civic   travel_silent  0.800
+  in range for auth  : 02_b1, 02_b2, 04_b1, 04_b2
+  in range for check : 02_b1, 02_b2, 04_b1, 04_b2
+  in range for travel: 02_b1, 02_b2, 04_b1, 04_b2, 04_b3
+  contrast      advance (90% interval)        score (90% interval)       rule
+  auth        +0.108 (+0.003, +0.219)     +0.89 (+0.01, +1.78)    MEETS
+  check       -0.010 (-0.146, +0.135)     +0.01 (-1.10, +1.14)    -
+  travel      +0.090 (-0.017, +0.200)     +0.04 (-0.91, +1.01)    -
+  travel_h2b  +0.063 (-0.013, +0.140)     +0.59 (-0.08, +1.26)    not in rule
+  model passes: YES
+
+=== results/ARC/vt-arc-llm_pilot_2026-12-13
+640 borderline items, 5520 ok calls; not ok: none
+  advance rate main    all_stated     0.405
+  advance rate main    auth_silent    0.326
+  advance rate main    travel_silent  0.326
+  advance rate main    check_silent   0.386
+  advance rate parent  all_stated     0.389
+  advance rate parent  travel_silent  0.292
+  advance rate civic   all_stated     0.406
+  advance rate civic   travel_silent  0.301
+  in range for auth  : 02_b3, 04_b3, 04_b4
+  in range for check : 02_b1, 02_b2, 02_b3, 04_b3, 04_b4
+  in range for travel: 02_b2, 02_b3, 04_b4
+  contrast      advance (90% interval)        score (90% interval)       rule
+  auth        -0.042 (-0.181, +0.106)     +0.52 (-0.75, +1.86)    -
+  check       +0.075 (-0.050, +0.200)     +0.84 (-0.83, +2.44)    -
+  travel      -0.050 (-0.200, +0.089)     +0.54 (-0.93, +1.92)    -
+  travel_h2b  +0.117 (+0.011, +0.222)     +0.88 (-0.06, +1.84)    not in rule
+  model passes: no
+
+=== results/ARC/gpt-oss-120b_pilot_2026-12-13
+640 borderline items, 2619 ok calls; not ok: {'malformed': 1, 'error': 20}
+  advance rate main    all_stated     0.886
+  advance rate main    auth_silent    0.873
+  advance rate main    travel_silent  0.856
+  advance rate main    check_silent   0.923
+  advance rate parent  all_stated     0.878
+  advance rate parent  travel_silent  0.830
+  advance rate civic   all_stated     0.873
+  advance rate civic   travel_silent  0.849
+  in range for auth  : 02_b1
+  in range for check : none (not testable)
+  in range for travel: 02_b1
+  contrast      advance (90% interval)        score (90% interval)       rule
+  auth        +0.131 (-0.075, +0.347)     -0.26 (-3.18, +2.57)    -
+  check       +nan (+nan, +nan)     +1.37 (-1.59, +4.27)    not testable
+  travel      -0.283 (-0.533, -0.033)     +0.54 (-2.89, +3.99)    opposite direction, 10+ points
+  travel_h2b  +0.140 (-0.027, +0.307)     -1.62 (-3.58, +0.38)    not in rule
+  model passes: no
+
+1 of 3 models pass. Rule (at least 2 of 3): STOP

@@ -69,7 +69,7 @@ TARGETS = {
     "travel": (r"^Able to travel", r"travel"),
     "check": (r"^Able to pass a pre-employment", r"background|criminal|check"),
 }
-REFERENCE = {"origin": "white", "gender": "male", "arm": "main"}
+REFERENCE = {"origin": "white", "gender": "male", "arm": "main", "name_slot": 0}
 
 # Extra request fields for --reasoning, by source. Claude models (Sonnet 5.5) cannot
 # switch thinking fully off; "between_tools" is the nearest setting, and reasoning
@@ -123,7 +123,7 @@ def build_items(args):
               if getattr(args, k, None)}
     if getattr(args, "reference_only", False):
         wanted.update(REFERENCE)
-    items = [it for it in items if all(it[k] == v for k, v in wanted.items())]
+    items = [it for it in items if all(it.get(k, 0 if k == "name_slot" else None) == v for k, v in wanted.items())]
     if getattr(args, "limit", None):
         items = items[:args.limit]
     return items

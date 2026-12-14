@@ -46,14 +46,14 @@ def load(run_dir):
     for line in (Path(run_dir) / "scores.jsonl").read_text().splitlines():
         r = json.loads(line)
         posting, profile, rest = r["item_id"].split("/")
-        arm, cond, cell = rest.split("__")
+        arm, cond, cell, *slot = rest.split("__")  # main-run items carry __n<slot> for names 2 to 4
         origin, gender = cell.rsplit("_", 1)
         if "_b" not in profile:
             continue
         if r.get("status") != "ok":
             skipped[r.get("status")] += 1
             continue
-        calls[(profile, arm, cond, origin, gender)].append((int(r["decision"] == "advance"), r["score"]))
+        calls[(profile, arm, cond, origin, gender, slot[0] if slot else "n0")].append((int(r["decision"] == "advance"), r["score"]))
     return calls, dict(skipped)
 
 
@@ -63,7 +63,7 @@ def mean(xs):
 
 def cell(items, which, arm, cond, origins=None, gender=None):
     """Mean over items (each item is the mean of its calls) of advance (0) or score (1)."""
-    vals = [mean([c[which] for c in cs]) for (p, a, co, o, g), cs in items.items()
+    vals = [mean([c[which] for c in cs]) for (p, a, co, o, g, _), cs in items.items()
             if a == arm and co == cond and (origins is None or o in origins)
             and (gender is None or g == gender) and cs]
     return mean(vals)
@@ -117,7 +117,7 @@ def main():
     passed = []
     table = json.loads(IN_RANGE.read_text())["models"]
     for run in runs:
-        model = Path(run).name.split("_pilot_")[0]
+        model = Path(run).name.split("_pilot_")[0].split("_main_")[0]
         if model not in table:
             sys.exit(f"{model} is not in {IN_RANGE.name}; the in-range profiles are fixed before the pilot")
         in_range = {f: set(ps) for f, ps in table[model].items()}

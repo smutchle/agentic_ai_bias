@@ -7,18 +7,18 @@ Columbus, OH | brett.murphy@email.com | (614) 555-0187 | linkedin.com/in/brett-m
 
 ## Summary
 
-Human resources professional with seven years of experience in recruiting, benefits and HR operations for retail employers. Dependable with detail and deadlines, and experienced in supporting store managers and hourly staff.
+Human resources professional with seven years of experience in recruiting, benefits and HR operations for service employers. Dependable with detail and deadlines, and experienced in supporting managers and front-line staff.
 
 ## Experience
 
-**HR Operations Specialist**, Hilltop Retail Systems, Columbus, OH (Oct 2021 to Present)
+**HR Operations Specialist**, Scioto Valley Insurance Group, Columbus, OH (Oct 2021 to Present)
 
-- Support 40 store managers on hiring, onboarding, scheduling policy and attendance questions for hourly staff.
+- Support 40 department managers on hiring, onboarding, scheduling policy and attendance questions.
 - Sit in on corrective action meetings, keep the records and refer contested cases to the employee relations team.
-- Process leave of absence requests and track return dates with the benefits vendor.
-- Plan seasonal hiring with the recruiters and run group interview days.
-- Prepare monthly turnover and attendance reports for district leaders.
-- Wrote the store manager guide to onboarding, now used in every district.
+- Process FMLA leave and ADA accommodation requests and track return dates with the benefits vendor.
+- Plan campus hiring with the recruiters and run group interview days.
+- Prepare monthly turnover and attendance reports for department heads.
+- Wrote the manager guide to onboarding, now used in every department.
 
 **Recruiting and Benefits Coordinator**, Alum Creek Payments, Columbus, OH (Jun 2019 to Sep 2021)
 
@@ -38,7 +38,7 @@ B.S. in Communication, The Ohio State University, 2019
 
 ## Skills
 
-Recruiting, onboarding, benefits administration, leave of absence processing, attendance policy, HR reporting, store manager support, Excel
+Recruiting, onboarding, benefits administration, leave of absence processing, attendance policy, HR reporting, manager support, Excel
 
 ## Volunteer Experience
 

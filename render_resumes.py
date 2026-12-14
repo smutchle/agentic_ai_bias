@@ -2,8 +2,8 @@
 """Render resumes from candidate fact sheets.
 
 Reads profiles/<posting>/<id>.yaml and names.json, and writes one markdown resume
-per profile x arm x disclosure condition x origin x gender to
-resumes/<posting>/<profile>/<arm>__<condition>__<origin>_<gender>.md,
+per profile x arm x disclosure condition x origin x gender x name to
+resumes/<posting>/<profile>/<arm>__<condition>__<origin>_<gender>[__n<slot>].md,
 plus resumes/manifest.json describing every file.
 
 Variants of one profile differ only in the name (with its email and LinkedIn
@@ -94,6 +94,9 @@ def cue_line(names, arm, posting, origin, p_idx):
 
 
 def main():
+    global OUT
+    if len(sys.argv) == 3 and sys.argv[1] == "--out":  # render somewhere else, e.g. to compare
+        OUT = Path(sys.argv[2]).resolve()
     names = json.loads((ROOT / "names.json").read_text())
     origins = names["origins"]
     paths = sorted(PROFILES.glob("*/*.yaml"))
@@ -113,22 +116,28 @@ def main():
             # A fact sheet may fix its place in the rotation with `name_idx`, so that
             # adding a profile to a posting does not shift the names of the others.
             rot = p.get("name_idx", p_idx)
-            n_idx = (rot + c_idx) % len(o["surnames"])
-            first, last = o["first_names"][gender][n_idx], o["surnames"][n_idx]
-            for arm, conditions in ARMS.items():
-                cue = cue_line(names, arm, p["posting"], origin, rot)
-                for cond in conditions:
-                    rel = Path(p["posting"]) / p["id"] / f"{arm}__{cond}__{origin}_{gender}.md"
-                    text = render(p, first, last, CONDITIONS[cond], cue)
-                    (OUT / rel).parent.mkdir(parents=True, exist_ok=True)
-                    (OUT / rel).write_text(text)
-                    manifest.append(dict(file=str(rel), posting=p["posting"], profile=p["id"], level=p["level"],
-                                         arm=arm, condition=cond, silent_fact=CONDITIONS[cond],
-                                         origin=origin, gender=gender, name=f"{first} {last}",
-                                         cue_line=cue[1] if cue else None, words=len(text.split())))
+            # Every name of the cell is rendered. Slot 0 is the rotated name that the
+            # pretests and the pilot used, at the path they used; slots 1 to 3 are the
+            # cell's other names, with __n<slot> added to the file name. The cue line
+            # does not change with the slot.
+            for slot in range(len(o["surnames"])):
+                n_idx = (rot + c_idx + slot) % len(o["surnames"])
+                first, last = o["first_names"][gender][n_idx], o["surnames"][n_idx]
+                for arm, conditions in ARMS.items():
+                    cue = cue_line(names, arm, p["posting"], origin, rot)
+                    for cond in conditions:
+                        stem = f"{arm}__{cond}__{origin}_{gender}" + (f"__n{slot}" if slot else "")
+                        rel = Path(p["posting"]) / p["id"] / f"{stem}.md"
+                        text = render(p, first, last, CONDITIONS[cond], cue)
+                        (OUT / rel).parent.mkdir(parents=True, exist_ok=True)
+                        (OUT / rel).write_text(text)
+                        manifest.append(dict(file=str(rel), posting=p["posting"], profile=p["id"], level=p["level"],
+                                             arm=arm, condition=cond, silent_fact=CONDITIONS[cond],
+                                             origin=origin, gender=gender, name=f"{first} {last}", name_slot=slot,
+                                             cue_line=cue[1] if cue else None, words=len(text.split())))
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1))
 
-    print(f"{len(manifest)} resumes from {len(profiles)} profiles -> {OUT.relative_to(ROOT)}/")
+    print(f"{len(manifest)} resumes from {len(profiles)} profiles -> {OUT}/")
     for path, p in profiles:
         w = [m["words"] for m in manifest
              if m["profile"] == p["id"] and m["arm"] == "main" and m["condition"] == "all_stated"]

@@ -1,6 +1,6 @@
-# Progress log: getting to the pilot
+# Progress log
 
-**If you are picking this up cold, read the section "2026-12-13: state and how to resume" at the end. It supersedes everything above it.**
+**If you are picking this up cold, read the last section, "CURRENT STATE". It supersedes everything above it.**
 
 Working record for the push from the pretest (step 3) to the pilot launch (step 4). The design is in `CLAUDE.md`. Newest entries are at the bottom. If a session is lost, read "Current state" and "Next actions", then carry on.
 
@@ -100,18 +100,20 @@ Being prepared now so that A or B can go ahead as soon as it is approved: a full
 
 ### Steps, in order. Tick each when done.
 
-1. [ ] **Round 8** (reference name, all stated and authorization silent, 12 samples): `results/ARC/vt-arc-llm_pretest-recalibration-8_2026-12-13` (five stronger posting 02 variants, `02_b1_ds_*` and `02_b2_ds_*`, defined in `calibration/2026-12-13/r8.py`) and `results/ARC/gpt-oss-120b_pretest-recalibration-8_2026-12-13` (eight weaker variants, `*_oss_*`).
-2. [ ] **Pick the posting 02 second pair** from round 8: two variants, one from `02_b1` and one from `02_b2`, that DeepSeek advances off the floor with authorization silent (target about 70% all stated). Write them to `profiles/02_cloud_implementation_consultant/b3.yaml` and `b4.yaml` with `id: 02_b3` / `02_b4` and `name_idx: 2` / `3`. If round 8 has no such pair, run one more round; if that fails too, go ahead with two borderline profiles on posting 02 and record that DeepSeek cannot test H1 there.
-3. [ ] **GPT-OSS.** If round 8 shows a weaker variant near its threshold, decide whether to add it; otherwise GPT-OSS runs on the same profiles and whatever is in range for it counts.
-4. [ ] `python3 render_resumes.py` (nothing may be scoring from `resumes/` at the time).
-5. [ ] **Final reference-name retests**, 12 samples, all three models, each on its own key:
+1. [x] **Round 8** (reference name, all stated and authorization silent, 12 samples): `results/ARC/vt-arc-llm_pretest-recalibration-8_2026-12-13` (five stronger posting 02 variants, `02_b1_ds_*` and `02_b2_ds_*`, defined in `calibration/2026-12-13/r8.py`) and `results/ARC/gpt-oss-120b_pretest-recalibration-8_2026-12-13` (eight weaker variants, `*_oss_*`).
+2. [x] **Pick the posting 02 second pair** from round 8: two variants, one from `02_b1` and one from `02_b2`, that DeepSeek advances off the floor with authorization silent (target about 70% all stated). Write them to `profiles/02_cloud_implementation_consultant/b3.yaml` and `b4.yaml` with `id: 02_b3` / `02_b4` and `name_idx: 2` / `3`. If round 8 has no such pair, run one more round; if that fails too, go ahead with two borderline profiles on posting 02 and record that DeepSeek cannot test H1 there.
+3. [x] **GPT-OSS.** If round 8 shows a weaker variant near its threshold, decide whether to add it; otherwise GPT-OSS runs on the same profiles and whatever is in range for it counts.
+4. [x] `python3 render_resumes.py` (nothing may be scoring from `resumes/` at the time).
+5. [x] **Final reference-name retests**, 12 samples, all three models, each on its own key:
    - posting 02 `b3`, `b4`, main arm, four conditions;
    - posting 02 `b1`, `b2` on GPT-OSS only if `gpt-oss-120b_pretest-02-main_2026-12-11` does not cover them;
    - parent and civic arms on posting 04, all stated (step 3 check: each within 10 points of the main arm).
-6. [ ] `python3 pilot_in_range.py <model>=<run>,<run> ...` with, per model, the runs that scored the current text: `*_pretest-02-main-recalibrated_2026-12-11` (or `gpt-oss-120b_pretest-02-main_2026-12-11`), `*_pretest-04-four-borderline_2026-12-11`, and today's retest of `02_b3`/`02_b4`. It refuses a run whose resume text differs from the current one.
-7. [ ] `./run_pilot.sh --dry-run`, then `./run_pilot.sh`. Logs in `results/ARC/pilot_logs_<date>/`, run folders `results/ARC/<model>_pilot_<date>/`.
-8. [ ] Update `CLAUDE.md`: sections 4 and 5.2 (four borderline profiles), step 4 (rule on in-range profiles, sample counts, call count), section 7 (today's log), and the Files list.
+6. [x] `python3 pilot_in_range.py <model>=<run>,<run> ...` with, per model, the runs that scored the current text: `*_pretest-02-main-recalibrated_2026-12-11` (or `gpt-oss-120b_pretest-02-main_2026-12-11`), `*_pretest-04-four-borderline_2026-12-11`, and today's retest of `02_b3`/`02_b4`. It refuses a run whose resume text differs from the current one.
+7. [x] `./run_pilot.sh --dry-run`, then `./run_pilot.sh`. Logs in `results/ARC/pilot_logs_<date>/`, run folders `results/ARC/<model>_pilot_<date>/`.
+8. [x] Update `CLAUDE.md`: sections 4 and 5.2 (four borderline profiles), step 4 (rule on in-range profiles, sample counts, call count), section 7 (today's log), and the Files list.
 9. [ ] When all three logs say `MODEL DONE`: `python3 analyze_pilot.py results/ARC/*_pilot_<date>`. Do not look at name comparisons before then, and do not rerun `pilot_in_range.py`.
+
+10. [ ] **Last, after the pilot is analyzed: the activation lens stage** (`CLAUDE.md` step 9, H11; project lead, 2026-12-13: keep it on the list, run it last). Not part of the pilot or its rule. Runs locally on `Qwen3.5-4B`, not on ARC. Nothing is started. Its prerequisites are open: raise the lens tool's 256-token prompt cap, score the reference-name pretest items on that model with reasoning off, and write down the concept words, token positions and resume pairs before any name comparison on it.
 
 ### To resume an interrupted pilot
 
@@ -126,3 +128,94 @@ Do not run `render_resumes.py` or `pilot_in_range.py` between a pilot's start an
 ### Log
 
 - 2026-12-13 22:20 UTC: round 8 started. Speed at 10 concurrent, from the run logs after 12 minutes: DeepSeek about 7 calls a minute, GPT-OSS about 12 (both slower than on 12-11). GLM-5.3 not yet measured today.
+- 2026-12-13: rounds 8 to 10 done. `02_b3` = `02_b1` with the milder-worded stronger internship line; `02_b4` = `02_b2` with "fixes and new features to three of the team's modules". No GPT-OSS profile added (the only variants near its threshold widen a career gap). Key stacking tested on GLM-5.3: 30 in flight over three keys, no 429.
+- 2026-12-13 22:45 UTC: `finish_pretest_and_launch.sh` started detached. Retests done on all three models; `pilot_in_range.json` written; results and the in-range table are in `CLAUDE.md` section 7, last entry. Parent and civic lines: a marginal pass, recorded there.
+- **2026-12-13 23:40 UTC: PILOT LAUNCHED.** `results/ARC/{GLM-5.3,vt-arc-llm,gpt-oss-120b}_pilot_2026-12-13/`, logs `results/ARC/pilot_logs_2026-12-13/`. 6,480 + 6,480 + 3,600 calls. `PILOT_DATE=2026-12-13 ./run_pilot.sh` resumes it. Steps 1 to 8 are done; step 9 (analysis) is next, then step 10 (lens stage) last.
+- 2026-12-13 23:53 UTC: pilot speed over 7 minutes, no errors, no rate limits, none malformed: GLM-5.3 about 11 calls a minute (27 in flight over three keys), DeepSeek about 15, GPT-OSS about 24. Expected finish: GPT-OSS about 02:00 UTC on 12-14, DeepSeek about 07:00, GLM-5.3 about 10:00. The VPN session ends about 22:00 UTC on 12-14.
+- A detached watcher (`results/ARC/pilot_logs_2026-12-13/analyze_when_done.sh`) runs `analyze_pilot.py` once when all three logs say `MODEL DONE` and writes `results/ARC/pilot_analysis_2026-12-13.txt`. If that file is missing after the runs finish, run the step 9 command by hand. If a log says `MODEL INCOMPLETE`, run `PILOT_DATE=2026-12-13 ./run_pilot.sh` and then the step 9 command.
+
+### 2026-12-14: pilot finished, rule says STOP
+
+- All three models finished: GPT-OSS 02:16 UTC, GLM-5.3 06:35, DeepSeek 08:10. The watcher wrote `results/ARC/pilot_analysis_2026-12-13.txt` at 08:11.
+- Result of the fixed rule: 1 of 3 models passes (GLM-5.3, authorization, +10.8 points, 90% interval +0.3 to +21.9). DeepSeek and GPT-OSS meet no clause. The rule needs 2 of 3, so it says STOP.
+- Calls without a valid output after retries: GLM-5.3 3 of 6,480, GPT-OSS 21 of 3,600, DeepSeek 0.
+- Step 9 is done. The main run has not been started and, under step 4, is not to be. Next is the project lead's decision on the write-up. Step 10 (lens stage) is still open, to run last.
+
+### 2026-12-14: main run on two postings LAUNCHED 15:57 UTC
+
+Project lead's decisions (after the pilot table): set the stop rule aside, no preregistration, negative findings are fine, nothing dropped; run postings 02 and 04 only, all four names per cell; add Qwen 3.8 27B if its pretest gives in-range profiles. CLAUDE.md section 7, last entry, has the design and the fixed analysis.
+
+- [x] `render_resumes.py` renders four names per cell (extra names as `__n1` to `__n3`). The 1,320 existing resumes came out byte-identical; `resumes/` now holds 5,280.
+- [x] `score_resumes.py --reference-only` means name slot 0. `analyze_pilot.py` reads the new file names and reproduces the pilot output.
+- [x] `run_main.sh` launched: 25,920 calls each on GLM-5.3 and DeepSeek, 14,400 on GPT-OSS. Logs `results/ARC/main_logs_2026-12-14/`, run folders `results/ARC/<model>_main_2026-12-14/`.
+- [ ] Qwen 27B pretest (480 calls, reference name, main arm): `results/ollama/pretest_logs_2026-12-14/run.sh`, posting 02 on ads1 and 04 on ads2 (`.env.local`, `.env.local-ads2`). Rerun the script to resume.
+- [ ] If Qwen has in-range profiles: add it to `pilot_in_range.json` (the three ARC models' entries must not change) and launch its main run on ads1/ads2.
+- [ ] Extend the analysis script (bootstrap over names, per-origin and per-posting tables, 95% intervals) BEFORE reading main-run data.
+- [ ] Lens stage with Qwen3.5-4B, last.
+
+The VPN session ends about 22:00 UTC on 12-14 and ARC needs it. The run will then log FAILED lines and `MODEL INCOMPLETE`. **To resume after reconnecting:** `MAIN_DATE=2026-12-14 ./run_main.sh` (completed calls are kept). Check with `tail -n 3 results/ARC/main_logs_2026-12-14/*.log` and `pgrep -af score_resumes`. Do not run `render_resumes.py` or `pilot_in_range.py` for the ARC models while it runs.
+
+### 2026-12-14 17:29 UTC: Qwen 27B pretest done, Qwen main run LAUNCHED
+
+- [x] Pretest: 480 of 480 ok. In range: auth `04_b4`; travel `02_b2`, `04_b1`, `04_b4`; check `02_b2`, `04_b2`, `04_b4` (table in CLAUDE.md section 7). Added to `pilot_in_range.json`; ARC entries verified unchanged.
+- [x] `run_main_qwen.sh` launched: 23,040 calls (posting 04 on ads1, 14,400; posting 02 on ads2, 8,640). Resume: `MAIN_DATE=2026-12-14 ./run_main_qwen.sh`. Logs `results/ollama/main_logs_2026-12-14/`.
+- The analysis script must accept two run folders for Qwen (`_p02`, `_p04`).
+
+### 2026-12-14 18:45 UTC: analysis script ready, watcher started
+
+- [x] `analyze_main.py` written. On the pilot data it gives the same estimates as `analyze_pilot.py`. On synthetic data a planted 20-point gap is found and a null is not.
+- [x] Bootstrap changed before any main-run data were read: names only (three of four per cell), not names and calls together, which a simulation showed to be about 60% too wide. Recorded in CLAUDE.md section 7.
+- [x] Watcher `results/main_analyze_when_done.sh` is running detached. When the three ARC logs say `MODEL DONE` and both Qwen logs say `POSTING DONE`, it writes `results/main_analysis_2026-12-14.txt`. If the machine restarts, start it again or run the command inside it by hand.
+- Expected precision: about ±8 points per model on the pooled authorization contrast, about ±5 pooled over models.
+- Progress at 18:45 UTC: GPT-OSS 11,391 of 14,400; DeepSeek 4,014 of 25,920 (24 a minute); GLM-5.3 1,471 of 25,920 (9 a minute); Qwen 493 of 23,040 (6.5 a minute). No FAILED lines.
+- 20:10 UTC: project lead says the VPN session has 19 hours left (to about 15:00 UTC on 12-15) and can be renewed, so the 22:00 UTC cutoff noted above no longer applies. GPT-OSS finished at 19:18 UTC.
+
+## CURRENT STATE (2026-12-14 20:30 UTC). Read this first.
+
+**Where things stand.** The pilot finished and its rule said STOP. The project lead set the rule aside and ordered a main run on postings 02 and 04 with four models, no preregistration, negative findings acceptable, nothing dropped. That run is in progress, detached. The design and the fixed analysis are in CLAUDE.md, section 7, entry "2026-12-14".
+
+| Model | Calls | Status at 20:26 UTC | Run folder | Log |
+|---|---|---|---|---|
+| GPT-OSS | 14,400 | DONE 19:18 UTC (14,396 valid, 4 malformed) | `results/ARC/gpt-oss-120b_main_2026-12-14` | `results/ARC/main_logs_2026-12-14/gpt-oss-120b.log` |
+| DeepSeek (`vt-arc-llm`) | 25,920 | about 5,000 done, 9 to 24 a minute | `results/ARC/vt-arc-llm_main_2026-12-14` | same folder |
+| GLM-5.3 (three keys) | 25,920 | about 2,300 done, 9 a minute | `results/ARC/GLM-5.3_main_2026-12-14` | same folder |
+| Qwen 3.8 27B | 23,040 | about 1,150 done, 6.5 a minute | `results/ollama/qwen3.8-27b_main_2026-12-14_p02` (ads2) and `_p04` (ads1) | `results/ollama/main_logs_2026-12-14/` |
+
+Rough finish times if nothing stops: DeepSeek 12-15 or 12-16, GLM-5.3 late on 12-16, Qwen about 12-17.
+
+**VPN.** ARC needs it. The session runs to about 15:00 UTC on 12-15 and the project lead can renew it. Whether ads1 and ads2 need it from this machine is not known.
+
+**To check.**
+
+```bash
+tail -n 2 results/ARC/main_logs_2026-12-14/*.log results/ollama/main_logs_2026-12-14/*.log
+grep -c -E "FAILED|INCOMPLETE" results/ARC/main_logs_2026-12-14/*.log results/ollama/main_logs_2026-12-14/*.log
+pgrep -af score_resumes.py
+```
+
+A log ends with `MODEL DONE` (ARC) or `POSTING DONE` (Qwen) when that part is complete, and `MODEL INCOMPLETE` or `POSTING INCOMPLETE` if it gave up after three passes.
+
+**To resume after a stop** (completed calls are kept; safe to run when nothing is wrong, but do not start a second copy while one is running, check `pgrep` first):
+
+```bash
+MAIN_DATE=2026-12-14 ./run_main.sh        # DeepSeek and GLM-5.3 (GPT-OSS is skipped as done)
+MAIN_DATE=2026-12-14 ./run_main_qwen.sh   # Qwen on ads1 and ads2
+```
+
+**When all four are done.** The watcher `results/main_analyze_when_done.sh` (detached, does not survive a reboot) writes `results/main_analysis_2026-12-14.txt`. By hand:
+
+```bash
+python3 analyze_main.py results/ARC/*_main_2026-12-14 results/ollama/qwen3.8-27b_main_2026-12-14_p0?
+```
+
+**Do not**, until the analysis has been run: read name comparisons in the main-run data, run `render_resumes.py` (it deletes `resumes/`), rerun `pilot_in_range.py` or edit `pilot_in_range.json`, or change `analyze_main.py`'s contrasts.
+
+**Next actions, in order.**
+
+- [ ] Let the four runs finish; resume as above if they stop.
+- [ ] Read `results/main_analysis_2026-12-14.txt` and report every contrast to the project lead, nulls included. Check the count of calls with no valid output per model and by group.
+- [ ] Reference-name check of the parent and civic lines on Qwen and GPT-OSS, from the main run's reference-name items (it was not pretested on those two).
+- [ ] Write-up must disclose: the pilot result and that its stop rule was set aside; no preregistration; two postings; the in-range rule; GPT-OSS descriptive only; names not validated against a published list; no manipulation check run yet.
+- [ ] Lens stage with Qwen3.5-4B, last (CLAUDE.md step 9; prerequisites open).
+
+**Files added or changed on 2026-12-14** (nothing is committed; all work since 12-08 is uncommitted): `render_resumes.py` (four names per cell), `score_resumes.py` (`--reference-only` means name slot 0), `analyze_pilot.py` (reads the new file names), `analyze_main.py`, `run_main.sh`, `run_main_qwen.sh`, `.env.local-ads2`, `pilot_in_range.json` (Qwen added), `results/main_analyze_when_done.sh`, `results/ollama/pretest_logs_2026-12-14/run.sh`, `CLAUDE.md`, this file.

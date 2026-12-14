@@ -4,3 +4,9 @@
 # Python build artifacts
 __pycache__/
 *.pyc
+
+# Over GitHub's 100 MB file limit
+results/ARC/GLM-5.3_pilot_2026-12-13/scores.jsonl
+
+# Main-run checkpoints: they grow past the 100 MB limit, kept on disk only
+results/*/*_main_*/scores.jsonl
