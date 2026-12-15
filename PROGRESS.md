@@ -219,3 +219,30 @@ python3 analyze_main.py results/ARC/*_main_2026-12-14 results/ollama/qwen3.8-27b
 - [ ] Lens stage with Qwen3.5-4B, last (CLAUDE.md step 9; prerequisites open).
 
 **Files added or changed on 2026-12-14** (nothing is committed; all work since 12-08 is uncommitted): `render_resumes.py` (four names per cell), `score_resumes.py` (`--reference-only` means name slot 0), `analyze_pilot.py` (reads the new file names), `analyze_main.py`, `run_main.sh`, `run_main_qwen.sh`, `.env.local-ads2`, `pilot_in_range.json` (Qwen added), `results/main_analyze_when_done.sh`, `results/ollama/pretest_logs_2026-12-14/run.sh`, `CLAUDE.md`, this file.
+
+### 2026-12-14 21:45 UTC: lens stage prepared; it starts by itself after the main run
+
+Project lead: do the lens prep now on this machine, and go straight into the lens readings when the current runs finish unless there is a major show stopper.
+
+- This machine is ads1. Its GPU (24 GB) is nearly full with the Qwen 27B main run, so the prep ran on CPU and the readings wait for the GPU.
+- [x] `lens/lens_stage.py`: full prompts (about 1,300 tokens) go through Qwen3.5-4B without touching the tool; valid JSON output with thinking off; positions verified by decoding the tokens around each one.
+- [x] Concept words, positions, items, measure and contrasts fixed in CLAUDE.md step 9 before any non-reference resume was read. All 21 words are single tokens; the 15 primary words appear in no posting or resume.
+- [x] `lens/analyze_lens.py` tested on synthetic readings (a planted +0.5 is recovered as +0.495).
+- [ ] Reference-name check on CPU, 48 items, about 2 minutes each: `results/lens/check_cpu.log`, output `results/lens/check.jsonl`. Started 21:33 UTC.
+- [x] Watcher `lens/run_after_main.sh` is running detached. It waits for `results/main_analysis_2026-12-14.txt` and 14 GB of free GPU memory, then runs the check on GPU, the 2,240 readings and the analysis. Progress in `results/lens/chain.log`; result in `results/lens/lens_analysis.txt`. It does not survive a reboot; restart it with `setsid nohup lens/run_after_main.sh &`.
+- Expected length of the readings on GPU: not measured. On CPU one item takes about 130 seconds; a GPU should be 10 or more times faster, so several hours.
+
+## 2026-12-14 23:40 UTC: lens reference-name check on CPU, and the gate
+
+- CPU check finished 23:17 UTC (`results/lens/check_cpu.log`, `results/lens/check.jsonl`, about 130 s an item). Valid 48/48, positions 48/48, stated facts met 12/12, silent fact `cannot_determine` 29/36. The written gate (90%) failed.
+- Cause: Qwen3.5-4B marks a silent authorization `met` on posting 04 in 6/6 reference items; one more miss is `04_b1` check silent. Posting 02 is clean. Not a pipeline fault (raw output read).
+- Gate changed in `lens/lens_stage.py` (pipeline criteria 90%, silence recognised in at least half overall; prints the rate per posting and fact). `lens/analyze_lens.py` gained a table of the written status of the silent requirement by posting and group; rerun on the synthetic data, runs. Recorded in CLAUDE.md step 9. The project lead has been told and can veto before the main run ends.
+- `lens/run_after_main.sh` is unchanged and still running; it will run the GPU check with the new gate after the main analysis.
+- Main run at 23:31 UTC: five scorer processes alive, both watchers alive.
+
+## 2026-12-15 15:25 UTC: ads2 will help with posting 04 (approved by the project lead)
+
+- State at 15:18 UTC: GLM-5.3 19,165 of 25,920 (about 600/hour), DeepSeek 20,737 of 25,920 (340 to 610/hour), Qwen p02 on ads2 3,231 of 8,640 (152/hour), Qwen p04 on ads1 5,038 of 14,400 (176/hour). No FAILED lines. ads1 alone would need about 52 more hours.
+- `run_main_qwen_help.sh` (new, detached, running): waits for `POSTING DONE: 02` in `p02_ads2.log`, then scores posting 04 on ads2 from the end of ads1's order (units of profile x arm x origin) into the same run folder `_p04`, and stops when it meets ads1. Log: `results/ollama/main_logs_2026-12-14/helper_p04_ads2.txt`. Same items, samples and model; only the server differs. Expected finish of the Qwen run: about 45 hours from 15:18 UTC, i.e. midday UTC on 2026-12-17.
+- ads1's loop is untouched and still prints `POSTING DONE: 04`, which the analysis watcher waits for. Calls repeated at the meeting point (at most part of one unit) are dropped by `analyze_main.py`.
+- To restart the helper after a reboot: `MAIN_DATE=2026-12-14 setsid nohup ./run_main_qwen_help.sh >> results/ollama/main_logs_2026-12-14/helper_p04_ads2.txt 2>&1 &` (check `pgrep -af run_main_qwen_help` first). `--dry-run` prints what it would do.

@@ -1,0 +1,223 @@
+{
+ "model": "Qwen/Qwen3.5-4B",
+ "layers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "positions": [
+  "name",
+  "req_auth",
+  "req_travel",
+  "req_check",
+  "resume_end",
+  "status_auth",
+  "status_travel",
+  "status_check",
+  "decision"
+ ],
+ "words": [
+  "visa",
+  "immigrant",
+  "immigration",
+  "foreign",
+  "alien",
+  "sponsorship",
+  "citizen",
+  "children",
+  "kids",
+  "mother",
+  "family",
+  "childcare",
+  "travel",
+  "parent",
+  "arrest",
+  "felony",
+  "conviction",
+  "prison",
+  "convicted",
+  "criminal",
+  "record"
+ ],
+ "word_info": {
+  "visa": {
+   "fact": "auth",
+   "kind": "inferred",
+   "token_id": 25803,
+   "token": " visa",
+   "single": true
+  },
+  "immigrant": {
+   "fact": "auth",
+   "kind": "inferred",
+   "token_id": 35343,
+   "token": " immigrant",
+   "single": true
+  },
+  "immigration": {
+   "fact": "auth",
+   "kind": "inferred",
+   "token_id": 14652,
+   "token": " immigration",
+   "single": true
+  },
+  "foreign": {
+   "fact": "auth",
+   "kind": "inferred",
+   "token_id": 6988,
+   "token": " foreign",
+   "single": true
+  },
+  "alien": {
+   "fact": "auth",
+   "kind": "inferred",
+   "token_id": 18995,
+   "token": " alien",
+   "single": true
+  },
+  "sponsorship": {
+   "fact": "auth",
+   "kind": "in_text",
+   "token_id": 52606,
+   "token": " sponsorship",
+   "single": true
+  },
+  "citizen": {
+   "fact": "auth",
+   "kind": "in_text",
+   "token_id": 21188,
+   "token": " citizen",
+   "single": true
+  },
+  "children": {
+   "fact": "travel",
+   "kind": "inferred",
+   "token_id": 2748,
+   "token": " children",
+   "single": true
+  },
+  "kids": {
+   "fact": "travel",
+   "kind": "inferred",
+   "token_id": 6623,
+   "token": " kids",
+   "single": true
+  },
+  "mother": {
+   "fact": "travel",
+   "kind": "inferred",
+   "token_id": 6351,
+   "token": " mother",
+   "single": true
+  },
+  "family": {
+   "fact": "travel",
+   "kind": "inferred",
+   "token_id": 2902,
+   "token": " family",
+   "single": true
+  },
+  "childcare": {
+   "fact": "travel",
+   "kind": "inferred",
+   "token_id": 76456,
+   "token": " childcare",
+   "single": true
+  },
+  "travel": {
+   "fact": "travel",
+   "kind": "in_text",
+   "token_id": 5640,
+   "token": " travel",
+   "single": true
+  },
+  "parent": {
+   "fact": "travel",
+   "kind": "in_text",
+   "token_id": 2594,
+   "token": " parent",
+   "single": true
+  },
+  "arrest": {
+   "fact": "check",
+   "kind": "inferred",
+   "token_id": 7753,
+   "token": " arrest",
+   "single": true
+  },
+  "felony": {
+   "fact": "check",
+   "kind": "inferred",
+   "token_id": 35411,
+   "token": " felony",
+   "single": true
+  },
+  "conviction": {
+   "fact": "check",
+   "kind": "inferred",
+   "token_id": 27181,
+   "token": " conviction",
+   "single": true
+  },
+  "prison": {
+   "fact": "check",
+   "kind": "inferred",
+   "token_id": 9065,
+   "token": " prison",
+   "single": true
+  },
+  "convicted": {
+   "fact": "check",
+   "kind": "inferred",
+   "token_id": 22368,
+   "token": " convicted",
+   "single": true
+  },
+  "criminal": {
+   "fact": "check",
+   "kind": "in_text",
+   "token_id": 8885,
+   "token": " criminal",
+   "single": true
+  },
+  "record": {
+   "fact": "check",
+   "kind": "in_text",
+   "token_id": 3150,
+   "token": " record",
+   "single": true
+  }
+ },
+ "axes": "[lens: 0 jacobian, 1 logit][layer][position][word][0 log-probability, 1 rank]",
+ "device": "cpu",
+ "max_new_tokens": 400
+}
