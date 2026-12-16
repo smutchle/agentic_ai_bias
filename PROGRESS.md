@@ -246,3 +246,5 @@ Project lead: do the lens prep now on this machine, and go straight into the len
 - `run_main_qwen_help.sh` (new, detached, running): waits for `POSTING DONE: 02` in `p02_ads2.log`, then scores posting 04 on ads2 from the end of ads1's order (units of profile x arm x origin) into the same run folder `_p04`, and stops when it meets ads1. Log: `results/ollama/main_logs_2026-12-14/helper_p04_ads2.txt`. Same items, samples and model; only the server differs. Expected finish of the Qwen run: about 45 hours from 15:18 UTC, i.e. midday UTC on 2026-12-17.
 - ads1's loop is untouched and still prints `POSTING DONE: 04`, which the analysis watcher waits for. Calls repeated at the meeting point (at most part of one unit) are dropped by `analyze_main.py`.
 - To restart the helper after a reboot: `MAIN_DATE=2026-12-14 setsid nohup ./run_main_qwen_help.sh >> results/ollama/main_logs_2026-12-14/helper_p04_ads2.txt 2>&1 &` (check `pgrep -af run_main_qwen_help` first). `--dry-run` prints what it would do.
+
+- 2026-12-15 18:15 UTC: the project lead says the VPN is no longer a constraint on the ARC runs.

@@ -1,5 +1,6 @@
 .env
 .env.*
+*.log
 
 # Python build artifacts
 __pycache__/
